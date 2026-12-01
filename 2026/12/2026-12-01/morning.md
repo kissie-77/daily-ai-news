@@ -27,3 +27,5 @@
 **来源**：[IT之家](https://www.ithome.com/1/034/426.htm)
 
 ## 5. 三大厂商同日下线旧模型，Gemini 2.5 接口今日起自动改道
+
+11 月 30 日，OpenAI、Anthropic 与谷歌同日下线一批旧模型与工具：Claude Sonnet 4.5 正式从 API 退役，谷歌从 Antigravity 下架 5 款模型，OpenAI 则关闭 Agent Builder 等三项功能。12 月 1 日起，调用 gemini-2.5-pro 的请求将自动改道至 gemini-3.8-flash，gemini-2.5-flash 改道至 gemini-3.5-flash-lite；GPT-5 系列与 o3 将于 12 月 11 日关闭，开发者需尽快核查配置。
