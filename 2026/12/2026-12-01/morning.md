@@ -13,3 +13,7 @@
 11 月 30 日，Mistral 发布 Mistral Multimodal Embed（代号 Clipstral），1.24B 参数，把图片、短视频片段与多语言文本映射进同一个 1024 维向量空间，权重与推理代码按 Apache 2.0 协议开源。模型由 4.09 亿参数视觉模块、5 千万参数视频时序模块与 7.83 亿参数文本模块组成，单张 H100 或 H200 即可部署，面向图库检索与企业内网搜索场景。
 
 **来源**：[TestingCatalog](https://www.testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model/)
+
+## 3. 小米开源 4B 多模态模型 Xiaomi-Lens-0
+
+11 月 30 日，小米发布并开源 4B 多模态模型 Xiaomi-Lens-0，以 Qwen3.5-4B 为基座，仅新增特殊标记与一个轻量掩码解码器，新增参数不到总量 2%。模型能按自然语言指令识别画面目标、用边界框定位并沿轮廓分割，回答复杂视觉问题时还能标出推理依据的图像区域。模型权重、推理评测与两阶段训练代码已全部开放，相关技术已用于 HyperOS 的“灵感球”功能。
