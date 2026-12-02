@@ -4,15 +4,16 @@
 >
 > 更新时间：每天北京时间 10:00 左右。
 
-目前共收录 **6** 天、**24** 条新闻。
+目前共收录 **7** 天、**28** 条新闻。
 
 ## 目录
 
 <details open>
-<summary><strong>2026-12</strong>（1 天，5 条）</summary>
+<summary><strong>2026-12</strong>（2 天，9 条）</summary>
 
 | 日期 | 条数 | 当日新闻 |
 | --- | ---: | --- |
+| [2026-12-02](2026/12/2026-12-02/morning.md) | 4 | 亚马逊发布首个开源权重前沿模型 Ergo；英伟达发布 Nemotron 4 开源模型家族，首款 2027 年初上线；Anthropic 公布 Claude 发现的格密码理论弱点，强调现有加密不受影响；谷歌 DeepMind 发布开源模型 CellGemma，预测细胞对药物的反应 |
 | [2026-12-01](2026/12/2026-12-01/morning.md) | 5 | OpenAI 与 Anthropic 同日呼吁为前沿 AI 设限；Mistral 发布开源多模态嵌入模型 Clipstral；小米开源 4B 多模态模型 Xiaomi-Lens-0；阿里千问发布全双工实时语音模型 Qwen-Audio-3.1-Live；三大厂商同日下线旧模型，Gemini 2.5 接口今日起自动改道 |
 
 </details>
