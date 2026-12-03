@@ -33,3 +33,5 @@
 **来源**：[Hugging Face](https://huggingface.co/blog/allenai/molmoweb2)
 
 ## 6. 杰夫·迪恩的 Discovery Loop 完成 12 亿美元种子轮融资
+
+12 月 2 日，前谷歌首席科学家杰夫·迪恩宣布其 8 月创办的 Discovery Loop 已关闭超额认购的 12 亿美元种子轮，由 Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Alphabet 及 200 多位个人投资者跟投。公司定位为公益公司，目标是构建能帮助研究人员与工程师解决机器学习、科学与工程难题的 AI 系统，目前团队已扩至 43 人，并称已运行超过 5000 次自动化改进循环。
