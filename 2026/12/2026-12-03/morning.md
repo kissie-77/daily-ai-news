@@ -9,3 +9,5 @@
 **来源**：[9to5Google](https://9to5google.com/2026/12/02/gemini-4-live/)
 
 ## 2. OpenAI 把主动智能体 Dots 扩展到 ChatGPT Plus 全球用户
+
+12 月 2 日，OpenAI 宣布 ChatGPT Plus 订阅用户也能使用 9 月首发的主动智能体 Dots，欧洲经济区、英国与瑞士同步开放，Plus 档每月 20 美元即可入门。Dots 拥有自己的虚拟电脑，可结合既往对话偏好调用一万多个插件订座、购物、起草邮件或盯价格变化；此次还新增任务活动视图，并预告将为每个 Dot 配专属邮箱地址。
