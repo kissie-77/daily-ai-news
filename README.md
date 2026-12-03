@@ -4,15 +4,16 @@
 >
 > 更新时间：每天北京时间 10:00 左右。
 
-目前共收录 **7** 天、**28** 条新闻。
+目前共收录 **8** 天、**34** 条新闻。
 
 ## 目录
 
 <details open>
-<summary><strong>2026-12</strong>（2 天，9 条）</summary>
+<summary><strong>2026-12</strong>（3 天，15 条）</summary>
 
 | 日期 | 条数 | 当日新闻 |
 | --- | ---: | --- |
+| [2026-12-03](2026/12/2026-12-03/morning.md) | 6 | 谷歌发布 Gemini 4 Live 与 Live Translate，首音延迟降至 0.39 秒；OpenAI 把主动智能体 Dots 扩展到 ChatGPT Plus 全球用户；小米发布具身多视角生成编辑模型 Xiaomi-Robotics-U1；九部门印发“人工智能+城市治理”行动意见，目标 2030 年建成城市治理智能体；Ai2 开源视觉网页智能体 MolmoWeb 2，用强化学习练长程浏览；杰夫·迪恩的 Discovery Loop 完成 12 亿美元种子轮融资 |
 | [2026-12-02](2026/12/2026-12-02/morning.md) | 4 | 亚马逊发布首个开源权重前沿模型 Ergo；英伟达发布 Nemotron 4 开源模型家族，首款 2027 年初上线；Anthropic 公布 Claude 发现的格密码理论弱点，强调现有加密不受影响；谷歌 DeepMind 发布开源模型 CellGemma，预测细胞对药物的反应 |
 | [2026-12-01](2026/12/2026-12-01/morning.md) | 5 | OpenAI 与 Anthropic 同日呼吁为前沿 AI 设限；Mistral 发布开源多模态嵌入模型 Clipstral；小米开源 4B 多模态模型 Xiaomi-Lens-0；阿里千问发布全双工实时语音模型 Qwen-Audio-3.1-Live；三大厂商同日下线旧模型，Gemini 2.5 接口今日起自动改道 |
 
