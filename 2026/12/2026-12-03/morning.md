@@ -5,3 +5,7 @@
 ## 1. 谷歌发布 Gemini 4 Live 与 Live Translate，首音延迟降至 0.39 秒
 
 12 月 2 日，谷歌发布实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate，前者把首段语音响应延迟从 1 秒以上压到 0.39 秒，并加入可调思考档位、实时视觉回复与主动视频理解。高思考档下其 Tau Voice v2 得分达 79.6%，高于上一代的 65.1%；翻译模型则把 70 多种语言的同传启动等待从 3 秒以上缩短到 2 秒以内，两款模型将陆续进入 Gemini 应用、谷歌翻译、Meet 与智能眼镜。
+
+**来源**：[9to5Google](https://9to5google.com/2026/12/02/gemini-4-live/)
+
+## 2. OpenAI 把主动智能体 Dots 扩展到 ChatGPT Plus 全球用户
