@@ -21,3 +21,11 @@ Black Forest Labs 推出图像生成与编辑模型 FLUX 3.1 Image，100 万像�
 **来源**：[Google Research](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)
 
 ## 4. 微软发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言
+
+微软发布语音识别模型 MAI Transcribe 2.5，支持 65 种语言与最多 1 万个关键词偏置，一小时音频可在 6 秒内转写完成，定价为每小时音频 0.10 美元。官方称其在原有 60 种语言上词错误率较上一代相对降低 23%，复杂会议中的说话人区分错误率降低 66%，已通过 Microsoft Foundry 等渠道开放。
+
+**来源**：[Microsoft AI](https://microsoft.ai/news/mai-transcribe-2-5/)
+
+## 5. Cognition 完成超 30 亿美元融资，估值达 780 亿美元
+
+12 月 3 日，编程智能体 Devin 的开发商 Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 与 Avenir 领投。公司称自 9 月上一轮以来 Devin 每日合并的拉取请求增长 95%，收入年化运行率从近 9 亿美元升至超 14 亿美元，新资金将投向多智能体协作与软件安全两条线。
