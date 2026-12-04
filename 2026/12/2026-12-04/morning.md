@@ -13,3 +13,11 @@
 Black Forest Labs 推出图像生成与编辑模型 FLUX 3.1 Image，100 万像素出图约 3 秒、1600 万像素不到 15 秒，第三方 Elo 排名较上一代上升 14 位并超过 Nano Banana 2.1。模型新增蒙版局部编辑与精确位置控制，提供快速与质量两档，100 万像素单图价格分别为 0.015 与 0.030 美元，面向电商目录、虚拟试穿等大批量场景。
 
 **来源**：[Black Forest Labs](https://bfl.ai/blog/flux-3-1)
+
+## 3. 谷歌发布开源医疗模型 MedGemma 2，原生支持工具调用
+
+谷歌宣布面向医疗 AI 开发者的开源模型 MedGemma 2 正式可用，基于 Gemma 4，把链式推理与结构化函数调用结合，可生成 SQL 与 FHIR 查询调取病历、编写临床评分代码并引用指南原文。模型提供每 token 激活 40 亿的 260 亿参数 MoE 版与适合移动设备的 E4B 版，可部署在医院本地服务器、私有云乃至离线工作站。
+
+**来源**：[Google Research](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)
+
+## 4. 微软发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言
