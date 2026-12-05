@@ -27,3 +27,5 @@ Anthropic 与 AWS 宣布 Claude Managed Agents 在 Amazon Bedrock 开放公开�
 **来源**：[Claude](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)
 
 ## 5. Mistral 发布碰撞物理模型 Crashtral，数秒预测整车变形
+
+Mistral 推出首个物理基础模型 Crashtral，基于约 4 万次整车碰撞仿真训练，可在数秒内预测正面碰撞的车身变形与应力分布。模型目前处于预览阶段，权重计划于 2027 年 1 月在 Hugging Face 开源。
