@@ -33,3 +33,5 @@ Mistral 推出首个物理基础模型 Crashtral，基于约 4 万次整车碰�
 **来源**：[TechRepublic](https://www.techrepublic.com/article/news-mistral-crashtral-ai-frontal-crash-simulation/)
 
 ## 6. OpenAI 年化收入停在约 500 亿美元，低于内部目标近两成
+
+据华尔街日报报道，OpenAI 11 月底年化收入约 500 亿美元，与两个月前基本持平，低于第四季度内部预期近 20%。报道将增长放缓部分归因于 GPT-6.2 反响平淡，OpenAI 尚未就数字置评。
