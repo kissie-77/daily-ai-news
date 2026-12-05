@@ -23,3 +23,5 @@ DeepSeek 公布系统性风险管理政策概要，按网络攻击、生化风�
 ## 4. Claude Managed Agents 登陆 Amazon Bedrock 公开预览
 
 Anthropic 与 AWS 宣布 Claude Managed Agents 在 Amazon Bedrock 开放公开预览，企业可在 AWS 治理体系下构建长时运行的智能体。服务由 AWS 运营，提示、记忆与会话历史保留在 AWS 内，且不额外收取平台费。
+
+**来源**：[Claude](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)
