@@ -31,3 +31,5 @@ Anthropic 与 AWS 宣布 Claude Managed Agents 在 Amazon Bedrock 开放公开�
 Mistral 推出首个物理基础模型 Crashtral，基于约 4 万次整车碰撞仿真训练，可在数秒内预测正面碰撞的车身变形与应力分布。模型目前处于预览阶段，权重计划于 2027 年 1 月在 Hugging Face 开源。
 
 **来源**：[TechRepublic](https://www.techrepublic.com/article/news-mistral-crashtral-ai-frontal-crash-simulation/)
+
+## 6. OpenAI 年化收入停在约 500 亿美元，低于内部目标近两成
