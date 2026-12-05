@@ -15,3 +15,5 @@ DeepSeek 公布系统性风险管理政策概要，按网络攻击、生化风�
 **来源**：[CASRAI](https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026)
 
 ## 3. 豆包工作“AI 同事”向企业开放，智能体有了独立身份
+
+字节跳动将“豆包工作伙伴”升级为“豆包工作 AI 同事”并向飞书企业客户全量开放。智能体在组织中有独立姓名、部门和上级，可经审批加入团队并按权限执行跨群沟通、文档生成和业务系统操作。
