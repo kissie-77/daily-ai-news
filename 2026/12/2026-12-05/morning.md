@@ -11,3 +11,5 @@
 ## 2. DeepSeek 发布 AI 系统风险管理政策，为开源权重设门槛
 
 DeepSeek 公布系统性风险管理政策概要，按网络攻击、生化风险、有害操纵和失控四类风险分三档评估模型。达到前沿水平的最强模型若无法证明留有安全余量，权重可能不再公开下载，但公司称仍坚持开源权重路线。
+
+**来源**：[CASRAI](https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026)
