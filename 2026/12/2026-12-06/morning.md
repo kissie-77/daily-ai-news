@@ -25,3 +25,5 @@ YouTube 宣布完全由 AI 生成的曲目不再参与 YouTube Music 与 Premium
 英伟达向 SEC 提交延期申报通知，称无法按期提交截至 10 月 25 日的季报，董事会调查与出口管制审查仍在进行。公司承认财务报告内部控制存在重大缺陷，但称未造成历史财报错报，预计在延期期内提交。
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
+
+## 5. 2026 中国人工智能大会在成都开幕，聚焦产业与人才
