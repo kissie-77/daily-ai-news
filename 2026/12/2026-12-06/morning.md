@@ -9,3 +9,7 @@
 **来源**：[Anthropic](https://www.anthropic.com/news/joint-statement-cryptography)
 
 ## 2. MiniMax M4 与 Kimi K3.1 Pro 并列中国开放模型第一，任务成本不到一半
+
+Artificial Analysis 智能指数中 M4 与 Kimi K3.1 Pro 同为 47 分，并列中国开放模型最高。单次评测任务成本 M4 为 1.74 美元，不到 Kimi 的一半，权重将在安全审查后数周内发布。
+
+**来源**：[The Decoder](https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/)
