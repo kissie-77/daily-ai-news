@@ -17,3 +17,7 @@ Artificial Analysis 智能指数中 M4 与 Kimi K3.1 Pro 同为 47 分，并列�
 ## 3. YouTube 将全 AI 生成音乐排除出订阅收益分成
 
 YouTube 宣布完全由 AI 生成的曲目不再参与 YouTube Music 与 Premium 的订阅收益分成，人类主导、AI 辅助的作品保留资格。平台同时推出歌声模仿检测工具，并给 AI 深度参与的歌曲加标签。
+
+**来源**：[ITmedia](https://www.itmedia.co.jp/news/article/2612/05/2000003748/)
+
+## 4. 英伟达二十年来首次推迟季报，披露财务报告内控重大缺陷
