@@ -27,3 +27,5 @@ YouTube 宣布完全由 AI 生成的曲目不再参与 YouTube Music 与 Premium
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
 
 ## 5. 2026 中国人工智能大会在成都开幕，聚焦产业与人才
+
+大会 12 月 5 日至 6 日在成都举行，由中国人工智能学会主办、电子科技大学承办，设主旨报告、三十余场专题论坛和成果体验展。同期召开全国人工智能学院院长年会，讨论 AI 人才培养与产教融合。
