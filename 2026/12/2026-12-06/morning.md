@@ -13,3 +13,7 @@
 Artificial Analysis 智能指数中 M4 与 Kimi K3.1 Pro 同为 47 分，并列中国开放模型最高。单次评测任务成本 M4 为 1.74 美元，不到 Kimi 的一半，权重将在安全审查后数周内发布。
 
 **来源**：[The Decoder](https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/)
+
+## 3. YouTube 将全 AI 生成音乐排除出订阅收益分成
+
+YouTube 宣布完全由 AI 生成的曲目不再参与 YouTube Music 与 Premium 的订阅收益分成，人类主导、AI 辅助的作品保留资格。平台同时推出歌声模仿检测工具，并给 AI 深度参与的歌曲加标签。
