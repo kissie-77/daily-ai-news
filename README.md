@@ -4,15 +4,16 @@
 >
 > 更新时间：每天北京时间 10:00 左右。
 
-目前共收录 **10** 天、**46** 条新闻。
+目前共收录 **11** 天、**51** 条新闻。
 
 ## 目录
 
 <details open>
-<summary><strong>2026-12</strong>（5 天，27 条）</summary>
+<summary><strong>2026-12</strong>（6 天，32 条）</summary>
 
 | 日期 | 条数 | 当日新闻 |
 | --- | ---: | --- |
+| [2026-12-06](2026/12/2026-12-06/morning.md) | 5 | Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密数学弱点；MiniMax M4 与 Kimi K3.1 Pro 并列中国开放模型第一，任务成本不到一半；YouTube 将全 AI 生成音乐排除出订阅收益分成；英伟达二十年来首次推迟季报，披露财务报告内控重大缺陷；2026 中国人工智能大会在成都开幕，聚焦产业与人才 |
 | [2026-12-05](2026/12/2026-12-05/morning.md) | 6 | 阿里开源 Qwen4-35B-A3B，每次推理仅激活 3B 参数；DeepSeek 发布 AI 系统风险管理政策，为开源权重设门槛；豆包工作“AI 同事”向企业开放，智能体有了独立身份；Claude Managed Agents 登陆 Amazon Bedrock 公开预览；Mistral 发布碰撞物理模型 Crashtral，数秒预测整车变形；OpenAI 年化收入停在约 500 亿美元，低于内部目标近两成 |
 | [2026-12-04](2026/12/2026-12-04/morning.md) | 6 | MiniMax 发布多模态 MoE 模型 M4，总参数 2.74T、上下文 100 万 token；Black Forest Labs 发布 FLUX 3.1 Image，1 兆像素生成仅需 3 秒；谷歌发布开源医疗模型 MedGemma 2，原生支持工具调用；微软发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言；Cognition 完成超 30 亿美元融资，估值达 780 亿美元；苹果发布 FastFrames 自回归视频扩散模型，实现交互级延迟 |
 | [2026-12-03](2026/12/2026-12-03/morning.md) | 6 | 谷歌发布 Gemini 4 Live 与 Live Translate，首音延迟降至 0.39 秒；OpenAI 把主动智能体 Dots 扩展到 ChatGPT Plus 全球用户；小米发布具身多视角生成编辑模型 Xiaomi-Robotics-U1；九部门印发“人工智能+城市治理”行动意见，目标 2030 年建成城市治理智能体；Ai2 开源视觉网页智能体 MolmoWeb 2，用强化学习练长程浏览；杰夫·迪恩的 Discovery Loop 完成 12 亿美元种子轮融资 |
