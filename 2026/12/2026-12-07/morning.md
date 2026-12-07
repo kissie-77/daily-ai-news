@@ -15,3 +15,9 @@
 **来源**：[AI Affairs](https://www.aiaffairs.com/government/china-police-ai-training-data-compliance-inspections/)
 
 ## 3. MiniMax 计划把下一代模型强化学习算力占比提至 50%
+
+MiniMax 创始人闫俊杰在 12 月 6 日伙伴日上表示，M4 预训练两个月前已基本完成，此后投入大规模强化学习，内部评价仍只给 50 分。公司计划在下一版模型中把强化学习所用算力从目前约 20% 提升到 50%。
+
+**来源**：[蓝鲸新闻](https://www.116.com.cn/articles/ywcCyb.html)
+
+## 4. 第 40 届 NeurIPS 在悉尼开幕，主会场录用 7900 篇论文
