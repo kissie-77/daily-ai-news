@@ -9,3 +9,9 @@
 **来源**：[广州日报大洋网](https://news.dayoo.com/finance/202612/06/171077_55031133.htm)
 
 ## 2. 公安部网安局：超六成受检 AI 企业训练数据环节有问题
+
+公安部网安局通报 2026 年已备案 AI 模型与服务检查结果，超过 60% 的受检企业在训练数据来源、标注或使用上存在问题，另有 200 余个服务未落实网络安全等级保护要求。通报强调，调用已备案底层模型的应用仍须自行履行备案与安全评估义务。
+
+**来源**：[AI Affairs](https://www.aiaffairs.com/government/china-police-ai-training-data-compliance-inspections/)
+
+## 3. MiniMax 计划把下一代模型强化学习算力占比提至 50%
