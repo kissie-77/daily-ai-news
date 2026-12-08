@@ -25,3 +25,7 @@ Cohere 于 12 月 7 日发布开源转写模型 Transcribe 2，仍为 20 亿参�
 Spirit AI 于 12 月 7 日开源具身基础模型 Spirit v1.8，称其仅用 500 小时预训练数据，动作预测误差就低于旧版 Spirit v1.5 使用 5000 小时数据的结果。模型已在 Moz1 机器人上完成真实家庭任务测试，权重与开发资源一并开放。
 
 **来源**：[Interesting Engineering](https://interestingengineering.com/ai-robotics/spirit-ai-open-sources-spirit-v1-8)
+
+## 5. 中国电信发布星辰大模型 Xing4.1-Preview，国产芯片与框架全流程训练
+
+中电信人工智能公司发布星辰大模型 Xing4.1-Preview，采用 285B 总参数、17B 激活参数的稀疏 MoE 架构，基于国产芯片和国产深度学习框架完成训练。模型支持 100 万 token 上下文，重点面向代码编程与长程智能体任务。
