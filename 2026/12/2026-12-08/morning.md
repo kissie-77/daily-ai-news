@@ -13,3 +13,7 @@
 英伟达、OpenAI、微软和 Notion 正在组建联盟，推动不同 AI 智能体之间交换数据与上下文，并已发信邀请其他厂商加入。该联盟承诺扩展新旧标准支持，让知识、技能和文档等上下文能跨智能体共享，减少切换工具时重建上下文的成本。
 
 **来源**：[Reuters](https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/)
+
+## 3. Cohere 发布 Transcribe 2 及可跑在消费设备上的 Nano 版
+
+Cohere 于 12 月 7 日发布开源转写模型 Transcribe 2，仍为 20 亿参数，但词错误率低于上一代，并新增词级时间戳和自动语言检测。同步推出的 Nano 版为 4.5 亿参数，可在消费级设备上运行。
