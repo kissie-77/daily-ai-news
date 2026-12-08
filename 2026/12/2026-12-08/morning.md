@@ -9,3 +9,7 @@
 **来源**：[IT之家](https://www.ithome.com/1/038/316.htm)
 
 ## 2. 英伟达、OpenAI、微软与 Notion 组建智能体互通联盟
+
+英伟达、OpenAI、微软和 Notion 正在组建联盟，推动不同 AI 智能体之间交换数据与上下文，并已发信邀请其他厂商加入。该联盟承诺扩展新旧标准支持，让知识、技能和文档等上下文能跨智能体共享，减少切换工具时重建上下文的成本。
+
+**来源**：[Reuters](https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/)
