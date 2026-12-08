@@ -21,3 +21,7 @@ Cohere 于 12 月 7 日发布开源转写模型 Transcribe 2，仍为 20 亿参�
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/)
 
 ## 4. 千寻智能开源具身模型 Spirit v1.8，500 小时数据胜过旧版 5000 小时
+
+Spirit AI 于 12 月 7 日开源具身基础模型 Spirit v1.8，称其仅用 500 小时预训练数据，动作预测误差就低于旧版 Spirit v1.5 使用 5000 小时数据的结果。模型已在 Moz1 机器人上完成真实家庭任务测试，权重与开发资源一并开放。
+
+**来源**：[Interesting Engineering](https://interestingengineering.com/ai-robotics/spirit-ai-open-sources-spirit-v1-8)
