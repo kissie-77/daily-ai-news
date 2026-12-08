@@ -17,3 +17,7 @@
 ## 3. Cohere 发布 Transcribe 2 及可跑在消费设备上的 Nano 版
 
 Cohere 于 12 月 7 日发布开源转写模型 Transcribe 2，仍为 20 亿参数，但词错误率低于上一代，并新增词级时间戳和自动语言检测。同步推出的 Nano 版为 4.5 亿参数，可在消费级设备上运行。
+
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/)
+
+## 4. 千寻智能开源具身模型 Spirit v1.8，500 小时数据胜过旧版 5000 小时
