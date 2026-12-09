@@ -27,3 +27,5 @@ World Labs 于 12 月 8 日发布世界模型 Atlas 的技术报告，披露其�
 **来源**：[World Labs](https://worldlabs.ai/blog/atlas-paper)
 
 ## 5. Intuit 与 Anthropic 推出 QuickBooks 插件，可在 Claude 内管账
+
+Intuit 与 Anthropic 12 月 8 日宣布扩大合作，QuickBooks 与 Intuit Accountant Suite 插件向所有美国 Claude 用户开放，企业和会计可在 Claude 内直接管理财务。QuickBooks 插件开放 500 多项能力，包括交易分类、账户对账和账单管理，每项变更都需用户批准后才入账。
