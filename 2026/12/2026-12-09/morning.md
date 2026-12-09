@@ -25,3 +25,5 @@ Google 于 12 月 8 日发布图像模型 Nano Banana 3，主打对象级精准�
 World Labs 于 12 月 8 日发布世界模型 Atlas 的技术报告，披露其为 140 亿参数的自回归扩散模型，用统一的视角合成框架同时做三维重建与生成，原生上下文为 128 个 1280×720 视角。公司计划在 2027 年初开放代码与模型权重，Atlas 目前已通过网页应用和开发者 API 提供。
 
 **来源**：[World Labs](https://worldlabs.ai/blog/atlas-paper)
+
+## 5. Intuit 与 Anthropic 推出 QuickBooks 插件，可在 Claude 内管账
