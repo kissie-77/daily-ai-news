@@ -9,3 +9,7 @@ Google 于 12 月 8 日发布图像模型 Nano Banana 3，主打对象级精准�
 **来源**：[Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
 
 ## 2. 生数科技开源实时视频模型 Vidu S3，消费级显卡可跑 1080P
+
+生数科技 12 月 8 日正式发布并开源实时流式视频模型 Vidu S3，包含数字人对话的 S3-Avatar 与实时换装换景的 S3-Editing，权重与代码已放出。两款模型在消费级多卡 GPU 上即可输出 1080P 实时流，系列分辨率在 5 个月内从 540P 提升到 1080P。
+
+**来源**：[腾讯新闻](https://news.qq.com/rain/a/20261208A0ESL000)
