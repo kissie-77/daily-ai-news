@@ -5,3 +5,7 @@
 ## 1. 谷歌 Gemini 智能体全球推广，可接入 Claude 与 OpenAI 模型
 
 谷歌 12 月 9 日宣布企业级 Gemini 智能体开始全球分阶段推广，嵌入 Gmail、Docs 等 Workspace 应用，也提供独立的网页与移动端入口。智能体默认由 Gemini 4 Neon 驱动，但管理员即日起可接入 Anthropic 的 Claude Opus 5.5 与 Sonnet 5.5，OpenAI 模型则于下周进入预览，谷歌称上线后将成为唯一同时提供三大封闭前沿模型家族的超大规模云厂商。
+
+**来源**：[DEV Community](https://dev.to/paullovelace/googles-gemini-agent-just-went-global-and-it-runs-claude-and-openai-too-2me3)
+
+## 2. Midjourney 发布 V9：边打字边出图，新增 4K 放大与思考模式
