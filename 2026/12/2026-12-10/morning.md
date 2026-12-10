@@ -9,3 +9,5 @@
 **来源**：[DEV Community](https://dev.to/paullovelace/googles-gemini-agent-just-went-global-and-it-runs-claude-and-openai-too-2me3)
 
 ## 2. Midjourney 发布 V9：边打字边出图，新增 4K 放大与思考模式
+
+Midjourney 于 12 月 9 日发布图像模型 V9，更换了全新底座，生成、放大、编辑拆为三套独立系统。新版支持输入提示词时实时预览画面、4K 放大补细节，以及用 --thinking 开启的思考模式来处理复杂构图与海报文字排版；V9 上线当日即成为默认模型，老用户可领 25 张免费额度体验，价格暂未公布。
