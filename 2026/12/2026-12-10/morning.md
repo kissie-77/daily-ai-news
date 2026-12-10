@@ -19,3 +19,5 @@ Midjourney 于 12 月 9 日发布图像模型 V9，更换了全新底座，生�
 OpenAI 12 月 9 日宣布与在线安全组织 Moonshot 合作，为 ChatGPT 推出针对持续暴力倾向对话的分级干预：先发出站内警告，仍不收敛则结束对话，屡次出现可暂停账号 24 小时，严重者永久停用。公司称在回溯测试中，约 60% 曾进入专家复核的账号会在更早阶段被拦截；启用防护的账号发出的潜在伤害风险消息数量平均减少 43%。
 
 **来源**：[Unite.AI](https://www.unite.ai/openai-begins-rolling-out-violence-risk-interventions-in-chatgpt/)
+
+## 4. 微软总裁呼吁美国立法强制高级 AI 安全测试
