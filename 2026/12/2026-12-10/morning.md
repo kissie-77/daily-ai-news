@@ -29,3 +29,5 @@ OpenAI 12 月 9 日宣布与在线安全组织 Moonshot 合作，为 ChatGPT 推
 ## 5. 英国 AI 安全研究所：开源 Kimi K3.1 Pro 在网络攻防测试中媲美 Claude Mythos 5
 
 英国 AI 安全研究所 12 月 8 日公布新一轮网络靶场评测：月之暗面开源权重模型 Kimi K3.1 Pro 在三项模拟企业网络攻击测试中，与 Anthropic 6 月的闭源前沿模型 Claude Mythos 5 表现相当，在最简单的靶场 10 次尝试完成 3 次完整攻击，略胜后者的 2 次。研究所指出，Kimi 未拒绝任何攻击任务且无需越狱，一次完整攻击的 API 成本约 42 美元；但靶场无真人防守方，结论不能直接推广到防护严密的真实网络。
+
+**来源**：[英国 AI 安全研究所](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)
