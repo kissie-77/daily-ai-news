@@ -33,3 +33,5 @@ OpenAI 12 月 9 日宣布与在线安全组织 Moonshot 合作，为 ChatGPT 推
 **来源**：[英国 AI 安全研究所](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)
 
 ## 6. 谷歌发布 ADK for Kotlin 2.0，支持图工作流与多模型适配
+
+谷歌 12 月 9 日发布面向 JVM 的智能体开发套件 ADK for Kotlin 2.0，核心是基于 Kotlin DSL 的图工作流编排，支持类型化函数节点、分类路由、声明式重试与人工介入检查点。新版还加入双向实时流、Claude 与 OpenAI 的官方适配器、Spring AI 集成、OpenTelemetry 追踪及可视化开发界面，并覆盖 Android 端侧 Gemini Nano 场景。
