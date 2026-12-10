@@ -23,3 +23,5 @@ OpenAI 12 月 9 日宣布与在线安全组织 Moonshot 合作，为 ChatGPT 推
 ## 4. 微软总裁呼吁美国立法强制高级 AI 安全测试
 
 微软总裁 Brad Smith 12 月 8 日在华盛顿呼吁美国国会立法，要求最先进的 AI 模型接受强制安全测试，称仅靠自愿披露已不够。他建议授权行政部门机构像药监局审批药品一样制定并执行安全标准，并要求政府招聘更多 AI 安全专业人员；Smith 还重申应要求云服务商审查在其平台上开发 AI 应用的客户并标记可疑活动。
+
+**来源**：[Gadgets 360](https://www.gadgets360.com/ai/news/microsoft-president-brad-smith-mandatory-safety-testing-advanced-ai-12438349)
