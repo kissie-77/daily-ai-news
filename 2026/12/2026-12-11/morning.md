@@ -5,3 +5,7 @@
 ## 1. 金融 AI 公司 Rogo 完成 4 亿美元 E 轮融资，估值 37.5 亿美元
 
 Rogo 为投行、私募等金融机构提供 AI 分析工具，本轮由 Bessemer 与 General Catalyst 共同领投，估值较 4 月的 20 亿美元大幅抬升。公司称年经常性收入已突破 1 亿美元，自 1 月以来增长近 6 倍，客户超过 500 家机构。
+
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
+
+## 2. 智能体安全公司 Runlayer 获 9000 万美元 B 轮融资，纳德拉等参投
