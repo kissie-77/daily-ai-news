@@ -29,3 +29,5 @@ Runlayer 在 MCP 协议之上叠加安全与治理层，为 AI 智能体分配�
 ## 5. Meta 发布通用脑模型，一种模型读懂五类脑电记录
 
 Meta FAIR 发布的 Universal Brain Model 以约 11.3 万小时公开脑记录预训练，可统一处理 EEG、MEG、颅内脑电、fMRI 与 fNIRS 五种设备的数据。在自研基准 NeuralBench 的 74 项任务上，该模型在每种设备上均排名第一，代码与基准开源，较小权重以非商业许可发布。
+
+**来源**：[Meta FAIR](https://aidemos.atmeta.com/universal-brain/blog/)
