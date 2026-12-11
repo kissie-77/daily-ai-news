@@ -13,3 +13,5 @@ Rogo 为投行、私募等金融机构提供 AI 分析工具，本轮由 Besseme
 Runlayer 在 MCP 协议之上叠加安全与治理层，为 AI 智能体分配独立身份与受限权限、记录操作并拦截越权行为。本轮由 Iconiq 领投，微软 CEO 纳德拉、微软 AI 负责人苏莱曼等以天使身份参投，公司一年内已完成三轮融资、累计融资 1.32 亿美元。
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/)
+
+## 3. 谷歌发布 Gemini Transcribe 1 与 Transcribe Live 1 语音转写模型
