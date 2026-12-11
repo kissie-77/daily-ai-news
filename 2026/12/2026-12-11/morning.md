@@ -23,3 +23,5 @@ Runlayer 在 MCP 协议之上叠加安全与治理层，为 AI 智能体分配�
 ## 4. 博通 AI 芯片收入暴涨 245% 至 223 亿美元，下季指引 260 亿美元
 
 博通 2026 财年第四季度总营收 354 亿美元、同比增长 97%，AI 半导体收入 223 亿美元、同比增长 245%。公司预计下季度 AI 半导体收入 260 亿美元，同时将季度股息上调 11% 至每股 0.72 美元，并授权最高 200 亿美元回购。
+
+**来源**：[PR Newswire](https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html)
