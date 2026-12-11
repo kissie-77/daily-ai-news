@@ -33,3 +33,5 @@ Meta FAIR 发布的 Universal Brain Model 以约 11.3 万小时公开脑记录�
 **来源**：[Meta FAIR](https://aidemos.atmeta.com/universal-brain/blog/)
 
 ## 6. Anthropic 异步工具正式上线，Claude 不必等工具跑完再干活
+
+异步工具已在 Claude Messages API 中全面可用，应用可先告知 Claude 某次工具调用结果稍后返回，Claude 便先去做其他工作，待结果返回再继续处理。典型场景是 20 分钟的测试套件运行时，Claude 可同时撰写发布说明，适用于 Opus 4.8 及更新模型。
