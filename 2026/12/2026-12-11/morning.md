@@ -17,3 +17,5 @@ Runlayer 在 MCP 协议之上叠加安全与治理层，为 AI 智能体分配�
 ## 3. 谷歌发布 Gemini Transcribe 1 与 Transcribe Live 1 语音转写模型
 
 两款新模型分别面向批量与实时转写：前者单次可处理最长 8 小时音频、支持词级时间戳与最多 8 人说话人分离；后者面向实时语音智能体与 8kHz 电话音频。谷歌称两款模型在多项外部基准上精度均优于前代，现已在 Gemini API 与 AI Studio 上线。
+
+**来源**：[Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
