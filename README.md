@@ -4,15 +4,16 @@
 >
 > 更新时间：每天北京时间 10:00 左右。
 
-目前共收录 **15** 天、**72** 条新闻。
+目前共收录 **16** 天、**78** 条新闻。
 
 ## 目录
 
 <details open>
-<summary><strong>2026-12</strong>（10 天，53 条）</summary>
+<summary><strong>2026-12</strong>（11 天，59 条）</summary>
 
 | 日期 | 条数 | 当日新闻 |
 | --- | ---: | --- |
+| [2026-12-11](2026/12/2026-12-11/morning.md) | 6 | 金融 AI 公司 Rogo 完成 4 亿美元 E 轮融资，估值 37.5 亿美元；智能体安全公司 Runlayer 获 9000 万美元 B 轮融资，纳德拉等参投；谷歌发布 Gemini Transcribe 1 与 Transcribe Live 1 语音转写模型；博通 AI 芯片收入暴涨 245% 至 223 亿美元，下季指引 260 亿美元；Meta 发布通用脑模型，一种模型读懂五类脑电记录；Anthropic 异步工具正式上线，Claude 不必等工具跑完再干活 |
 | [2026-12-10](2026/12/2026-12-10/morning.md) | 6 | 谷歌 Gemini 智能体全球推广，可接入 Claude 与 OpenAI 模型；Midjourney 发布 V9：边打字边出图，新增 4K 放大与思考模式；OpenAI 为 ChatGPT 上线暴力风险干预措施，测试中风险消息减少 43%；微软总裁呼吁美国立法强制高级 AI 安全测试；英国 AI 安全研究所：开源 Kimi K3.1 Pro 在网络攻防测试中媲美 Claude Mythos 5；谷歌发布 ADK for Kotlin 2.0，支持图工作流与多模型适配 |
 | [2026-12-09](2026/12/2026-12-09/morning.md) | 5 | Google 发布图像模型 Nano Banana 3，可拆图层精准编辑；生数科技开源实时视频模型 Vidu S3，消费级显卡可跑 1080P；智元精灵 G2 机器人并线华天科技芯片封测产线；World Labs 发布 Atlas 技术报告，计划 2027 年初开源权重；Intuit 与 Anthropic 推出 QuickBooks 插件，可在 Claude 内管账 |
 | [2026-12-08](2026/12/2026-12-08/morning.md) | 6 | 阿里发布视频生成模型 HappyWan，单次可直出 45 秒；英伟达、OpenAI、微软与 Notion 组建智能体互通联盟；Cohere 发布 Transcribe 2 及可跑在消费设备上的 Nano 版；千寻智能开源具身模型 Spirit v1.8，500 小时数据胜过旧版 5000 小时；中国电信发布星辰大模型 Xing4.1-Preview，国产芯片与框架全流程训练；AI 材料公司开物纪完成近 1 亿美元 Pre-A 轮融资 |
