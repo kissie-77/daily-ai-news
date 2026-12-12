@@ -33,3 +33,5 @@ Anthropic 表示，未发布的内部模型 Model 7 能力大幅提升，使其�
 **来源**：[Al Jazeera](https://www.aljazeera.com/amp/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china)
 
 ## 6. DeepMind 发布 AlphaFold Kinome，预测细胞信号开关如何被拨动
+
+基于 AlphaFold 3 的新模型可预测激酶如何给目标蛋白加上磷酸基团、从而开关细胞信号通路，相关工作目前以预印本形式发布、尚未同行评审。DeepMind 与 EMBL-EBI 同时放出覆盖六个物种、超过 1.5 亿条的预计算预测，供非商业研究在 AlphaFold 数据库中查询。
