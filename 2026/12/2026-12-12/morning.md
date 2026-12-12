@@ -19,3 +19,5 @@ Claude Duet 已结束研究预览，面向 Pro、Max、Ultra 和 Team 订阅用�
 Anthropic 表示，未发布的内部模型 Model 7 能力大幅提升，使其将失对齐风险从「极低」上调至「低」，并将自动化 AI 研发风险从「低」改为「不确定」。作为应对，公司把下一代前沿模型的训练至少推迟六周，并将 100 多名员工转到对齐与安全工作上。
 
 **来源**：[Al Jazeera](https://www.aljazeera.com/amp/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment)
+
+## 4. 传 DeepSeek 拟以约 2500 亿美元估值在上海上市，最快明年 2 月递表
