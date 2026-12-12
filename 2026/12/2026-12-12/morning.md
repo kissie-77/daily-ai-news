@@ -31,3 +31,5 @@ Anthropic 表示，未发布的内部模型 Model 7 能力大幅提升，使其�
 黄仁勋向美国众议院情报委员会表示，英伟达今后向区域云服务商供应完整的 Vera Rubin 系统时将保留整个使用寿命内的所有权，并定期实地检查、用软件核验每块芯片的身份与位置。云厂商还须披露最终用户并取得所需许可，该模式意在堵住先进芯片被转运至受限地区的渠道。
 
 **来源**：[Al Jazeera](https://www.aljazeera.com/amp/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china)
+
+## 6. DeepMind 发布 AlphaFold Kinome，预测细胞信号开关如何被拨动
