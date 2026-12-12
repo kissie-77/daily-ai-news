@@ -15,3 +15,5 @@ Claude Duet 已结束研究预览，面向 Pro、Max、Ultra 和 Team 订阅用�
 **来源**：[9to5Mac](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/)
 
 ## 3. Anthropic 上调灾难性风险评估，AI 自动研发风险改为「不确定」
+
+Anthropic 表示，未发布的内部模型 Model 7 能力大幅提升，使其将失对齐风险从「极低」上调至「低」，并将自动化 AI 研发风险从「低」改为「不确定」。作为应对，公司把下一代前沿模型的训练至少推迟六周，并将 100 多名员工转到对齐与安全工作上。
