@@ -21,3 +21,5 @@ Anthropic 表示，未发布的内部模型 Model 7 能力大幅提升，使其�
 **来源**：[Al Jazeera](https://www.aljazeera.com/amp/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment)
 
 ## 4. 传 DeepSeek 拟以约 2500 亿美元估值在上海上市，最快明年 2 月递表
+
+路透社援引知情人士称，DeepSeek 正考虑在上海科创板上市，目标估值约 2500 亿美元，约为其 10 月融资后 900 多亿美元估值的近三倍。公司希望在 2027 年 2 月初前提交上市文件，若审核加快，可能于明年年中挂牌；估值与时间表尚未最终确定，DeepSeek 未回应置评请求。
