@@ -25,3 +25,5 @@ Anthropic 表示，未发布的内部模型 Model 7 能力大幅提升，使其�
 路透社援引知情人士称，DeepSeek 正考虑在上海科创板上市，目标估值约 2500 亿美元，约为其 10 月融资后 900 多亿美元估值的近三倍。公司希望在 2027 年 2 月初前提交上市文件，若审核加快，可能于明年年中挂牌；估值与时间表尚未最终确定，DeepSeek 未回应置评请求。
 
 **来源**：[The Express Tribune](https://tribune.com.pk/story/2644934/deepseek-weighs-250b-ipo-valuation-filing-by-early-february-people-say)
+
+## 5. 英伟达改向区域云厂商保留 AI 系统所有权，以防芯片被转运
