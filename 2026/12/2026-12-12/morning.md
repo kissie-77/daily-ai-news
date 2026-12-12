@@ -9,3 +9,5 @@
 **来源**：[MacRumors](https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/)
 
 ## 2. Anthropic 主动办公智能体 Claude Duet 取消等候名单，开放 150 多个国家
+
+Claude Duet 已结束研究预览，面向 Pro、Max、Ultra 和 Team 订阅用户开放，覆盖 iOS、Android、Mac 与网页端。它会查看已连接的邮箱、日历等工具并主动拾起任务，Anthropic 称其如今能自行完成更多步骤、请求用户批准的次数减少约三分之一；欧洲经济区、英国与瑞士暂未覆盖。
