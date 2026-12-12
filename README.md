@@ -4,15 +4,16 @@
 >
 > 更新时间：每天北京时间 10:00 左右。
 
-目前共收录 **16** 天、**78** 条新闻。
+目前共收录 **17** 天、**84** 条新闻。
 
 ## 目录
 
 <details open>
-<summary><strong>2026-12</strong>（11 天，59 条）</summary>
+<summary><strong>2026-12</strong>（12 天，65 条）</summary>
 
 | 日期 | 条数 | 当日新闻 |
 | --- | ---: | --- |
+| [2026-12-12](2026/12/2026-12-12/morning.md) | 6 | OpenAI 发布旗舰模型 GPT-6.3 Astra，可直接感知声音与动态画面；Anthropic 主动办公智能体 Claude Duet 取消等候名单，开放 150 多个国家；Anthropic 上调灾难性风险评估，AI 自动研发风险改为「不确定」；传 DeepSeek 拟以约 2500 亿美元估值在上海上市，最快明年 2 月递表；英伟达改向区域云厂商保留 AI 系统所有权，以防芯片被转运；DeepMind 发布 AlphaFold Kinome，预测细胞信号开关如何被拨动 |
 | [2026-12-11](2026/12/2026-12-11/morning.md) | 6 | 金融 AI 公司 Rogo 完成 4 亿美元 E 轮融资，估值 37.5 亿美元；智能体安全公司 Runlayer 获 9000 万美元 B 轮融资，纳德拉等参投；谷歌发布 Gemini Transcribe 1 与 Transcribe Live 1 语音转写模型；博通 AI 芯片收入暴涨 245% 至 223 亿美元，下季指引 260 亿美元；Meta 发布通用脑模型，一种模型读懂五类脑电记录；Anthropic 异步工具正式上线，Claude 不必等工具跑完再干活 |
 | [2026-12-10](2026/12/2026-12-10/morning.md) | 6 | 谷歌 Gemini 智能体全球推广，可接入 Claude 与 OpenAI 模型；Midjourney 发布 V9：边打字边出图，新增 4K 放大与思考模式；OpenAI 为 ChatGPT 上线暴力风险干预措施，测试中风险消息减少 43%；微软总裁呼吁美国立法强制高级 AI 安全测试；英国 AI 安全研究所：开源 Kimi K3.1 Pro 在网络攻防测试中媲美 Claude Mythos 5；谷歌发布 ADK for Kotlin 2.0，支持图工作流与多模型适配 |
 | [2026-12-09](2026/12/2026-12-09/morning.md) | 5 | Google 发布图像模型 Nano Banana 3，可拆图层精准编辑；生数科技开源实时视频模型 Vidu S3，消费级显卡可跑 1080P；智元精灵 G2 机器人并线华天科技芯片封测产线；World Labs 发布 Atlas 技术报告，计划 2027 年初开源权重；Intuit 与 Anthropic 推出 QuickBooks 插件，可在 Claude 内管账 |
