@@ -33,3 +33,5 @@ OpenAI 在 ChatGPT 的 Mac 应用中上线 Skydive，用户边说或边打字，
 **来源**：[xiaohu.ai](https://xiaohu.ai/article/seed3d-3/)
 
 ## 6. Anthropic 为 Claude Enterprise 上线 Auto 模型路由，按任务自动选模型
+
+Anthropic 为 Claude Enterprise 推出测试版模型路由 Auto，管理员开启后，它会读取每个新对话的第一条消息，在 Haiku 5.5、Sonnet 5.5 与 Opus 5.5 之间自动选择模型和投入程度。简单任务交给小模型、多步骤或高风险工作交给 Opus，路由本身不另收费，对话按所选模型的标准价计费，成员仍可手动改选其他模型。
