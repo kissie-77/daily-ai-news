@@ -13,3 +13,5 @@ DeepSeek 于 12 月 14 日把 V4.1 Flash 更新到 1214 版本，称该模型由
 OpenAI 在 ChatGPT 的 Mac 应用中上线 Skydive，用户边说或边打字，它就能看着实时屏幕画面在应用与文件之间导航、输入并完成任务。OpenAI 称其默认速度比原有电脑操作功能快 17 倍、最快档达 26 倍，且不保存屏幕图像、视频或音频；目前面向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 用户开放。
 
 **来源**：[MacRumors](https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/)
+
+## 3. 谷歌个人版 Gemini agent 在四国免费上线，可主动提醒并后台办事
