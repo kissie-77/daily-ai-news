@@ -4,15 +4,16 @@
 >
 > 更新时间：每天北京时间 10:00 左右。
 
-目前共收录 **19** 天、**88** 条新闻。
+目前共收录 **20** 天、**94** 条新闻。
 
 ## 目录
 
 <details open>
-<summary><strong>2026-12</strong>（14 天，69 条）</summary>
+<summary><strong>2026-12</strong>（15 天，75 条）</summary>
 
 | 日期 | 条数 | 当日新闻 |
 | --- | ---: | --- |
+| [2026-12-15](2026/12/2026-12-15/morning.md) | 6 | DeepSeek 更新 V4.1-Flash-1214，英伟达与昇腾联合训练、价格不变；OpenAI 推出 Skydive，ChatGPT 可实时看屏操控 Mac；谷歌个人版 Gemini agent 在四国免费上线，可主动提醒并后台办事；腾讯混元发布语音识别模型 Hy ASR 3.0，覆盖九大汉语方言区；字节跳动发布 Seed3D 3.0，1 至 6 张图生成可精修的 3D 模型；Anthropic 为 Claude Enterprise 上线 Auto 模型路由，按任务自动选模型 |
 | [2026-12-14](2026/12/2026-12-14/morning.md) | 2 | DeepSeek 之外，Kimi、MiniMax 等多家大模型厂商与华为昇腾开展合作；Anthropic 调查近 49 万名 Claude 用户，最普遍诉求是更安全的 AI |
 | [2026-12-13](2026/12/2026-12-13/morning.md) | 2 | 传谷歌已暂停与数据标注公司 Mercor 的合作；可灵 AI 完成股改，4.5 预览版开启 45 秒视频生成内测 |
 | [2026-12-12](2026/12/2026-12-12/morning.md) | 6 | OpenAI 发布旗舰模型 GPT-6.3 Astra，可直接感知声音与动态画面；Anthropic 主动办公智能体 Claude Duet 取消等候名单，开放 150 多个国家；Anthropic 上调灾难性风险评估，AI 自动研发风险改为「不确定」；传 DeepSeek 拟以约 2500 亿美元估值在上海上市，最快明年 2 月递表；英伟达改向区域云厂商保留 AI 系统所有权，以防芯片被转运；DeepMind 发布 AlphaFold Kinome，预测细胞信号开关如何被拨动 |
