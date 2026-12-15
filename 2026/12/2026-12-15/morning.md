@@ -19,3 +19,5 @@ OpenAI 在 ChatGPT 的 Mac 应用中上线 Skydive，用户边说或边打字，
 谷歌在 Gemini 应用中新增个人版 Gemini agent，以一条持续对话承接日常事务，先在美国、加拿大、澳大利亚和韩国免费推出，明年初再扩展到更多国家。它可连接 Gmail、日历、云端硬盘等应用做晨间汇总、提醒日程冲突、比价追踪优惠，部分地区还能代打商家电话或用 Google Pay 购物，发送消息、付款等动作需用户批准。
 
 **来源**：[Google 官方博客](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)
+
+## 4. 腾讯混元发布语音识别模型 Hy ASR 3.0，覆盖九大汉语方言区
