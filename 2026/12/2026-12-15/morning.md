@@ -15,3 +15,5 @@ OpenAI 在 ChatGPT 的 Mac 应用中上线 Skydive，用户边说或边打字，
 **来源**：[MacRumors](https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/)
 
 ## 3. 谷歌个人版 Gemini agent 在四国免费上线，可主动提醒并后台办事
+
+谷歌在 Gemini 应用中新增个人版 Gemini agent，以一条持续对话承接日常事务，先在美国、加拿大、澳大利亚和韩国免费推出，明年初再扩展到更多国家。它可连接 Gmail、日历、云端硬盘等应用做晨间汇总、提醒日程冲突、比价追踪优惠，部分地区还能代打商家电话或用 Google Pay 购物，发送消息、付款等动作需用户批准。
