@@ -21,3 +21,5 @@ OpenAI 在 ChatGPT 的 Mac 应用中上线 Skydive，用户边说或边打字，
 **来源**：[Google 官方博客](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)
 
 ## 4. 腾讯混元发布语音识别模型 Hy ASR 3.0，覆盖九大汉语方言区
+
+腾讯混元 12 月 14 日发布语音识别模型 Hy ASR 3.0，支持官话、粤语、闽语、吴语、客家话、湘语、晋语、赣语、徽语等九大汉语方言大区，并能结合上下文分辨同音词。官方称其在公开数据集与内部真实业务测试中错误率领先同类模型，还提供高召回与通用两档热词增强；该模型已上线元宝、腾讯云、WorkBuddy、ima 等平台。
