@@ -5,3 +5,7 @@
 ## 1. 谷歌发布音乐模型 Lyria 4，哼唱也能生成完整歌曲
 
 谷歌 DeepMind 发布 Lyria 4，会先规划前奏、主歌与副歌等歌曲结构，再生成约 45 秒至 5 分钟的音频。用户可上传哼唱或乐器片段作参考，试听后只改某段歌词、乐器或片段，无需整首重做；现已在 Google Flow Music、Gemini API 与 AI Studio 等渠道上线。
+
+**来源**：[Google Blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
+
+## 2. 国行 Apple 智能正式上线，Siri 等入口可调用阿里千问
