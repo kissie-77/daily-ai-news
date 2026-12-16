@@ -27,3 +27,5 @@
 **来源**：[GPUJournal](https://gpujournal.ai/story/nemotron-3-5-decision-open-weights-dec-15)
 
 ## 5. Claude Code 上线双向语音对话 Beta，口述需求即可改代码
+
+Anthropic 为 Claude Code 开放双向语音对话测试，Pro、Max、Ultra 与 Team 用户可在桌面端和网页端口述要开发或修改的内容，Claude 会语音回应并把需求交给当前编程会话执行。语音功能在云端与本地会话均可使用，但执行部分命令前仍需人工确认，移动端暂不在测试范围内。
