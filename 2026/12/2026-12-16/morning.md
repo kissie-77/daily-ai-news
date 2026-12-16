@@ -23,3 +23,5 @@
 ## 4. 英伟达正式发布开源决策模型 Nemotron 3.5 Decision
 
 英伟达发布首款开放权重决策模型 Nemotron 3.5 Decision，约 84.9 亿参数，权重已在 Hugging Face 免费开放。它不生成长文本，而是对给定选项输出概率，面向智能体内部的路由、工具选择与安全检查等高频判断，英伟达称单次决策中位延迟约 18 毫秒。
+
+**来源**：[GPUJournal](https://gpujournal.ai/story/nemotron-3-5-decision-open-weights-dec-15)
