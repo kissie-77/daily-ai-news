@@ -33,3 +33,5 @@ Anthropic 为 Claude Code 开放双向语音对话测试，Pro、Max、Ultra 与
 **来源**：[IT之家](https://www.ithome.com/1/042/535.htm)
 
 ## 6. OpenAI 研究：模型动态改写利用代码，NGINX 漏洞利用次次成功
+
+OpenAI 公布研究称，在高负载测试服务器上，写死的 NGINX HTTP/2 漏洞利用代码每次都失败，而由 GPT-6 Cyber 边运行边读取内存、动态调整的版本每次都实现了代码执行。该漏洞编号 CVE-2026-123007，已在 NGINX 1.30.7 与 1.31.9 中修复，OpenAI 借此提醒按「难以利用」低估漏洞严重性的评级方式需要重新审视。
