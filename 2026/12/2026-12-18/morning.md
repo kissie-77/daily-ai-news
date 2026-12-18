@@ -21,3 +21,7 @@ Anthropic 让数千个 Claude 智能体扫描公开基因组与蛋白质结构�
 **来源**：[Nature](https://www.nature.com/articles/d41586-026-04156-y)
 
 ## 4. Google 发布生物医学嵌入模型 EmbeddingGemma，可在院内离线运行
+
+Google DeepMind 推出面向健康 AI 开发者的开放多模态嵌入模型 EmbeddingGemma for Biomedicine，把医学影像、临床文本和单细胞基因表达映射到同一向量空间。模型可按需只加载文本或文本加图像编码器，压缩后的端侧版本小于 200MB，便于医院在本地做私有检索与 RAG，敏感数据不必外传。
+
+**来源**：[Google Blog](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
