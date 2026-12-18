@@ -33,3 +33,5 @@ Google DeepMind 推出面向健康 AI 开发者的开放多模态嵌入模型 Em
 **来源**：[第一财经](https://www.yicai.com/news/103495539.html)
 
 ## 6. ElevenLabs 推出首个唇形同步模型 Eleven Lipsync
+
+ElevenLabs 发布首个唇形同步模型 Eleven Lipsync，输入源视频和新音轨后，可让画面中正在说话的人口型与新音频对齐，未说话者的表情保持不变。该模型已上线 ElevenAPI、ElevenCreative 和托管 MCP 服务，可与 Eleven Dubbing v2.5 配合完成音视频本地化，但官方尚未公布定价。
