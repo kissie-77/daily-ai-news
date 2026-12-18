@@ -9,3 +9,7 @@
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
 
 ## 2. 腾讯混元发布 Hy Image 3.5，2K 生图 API 每张 0.20 元
+
+腾讯混元正式版 Hy Image 3.5 支持文生图与图生图，单次最多上传 5 张参考图、最高输出 2K，并新增透明生成、组图生成和视觉指代三项能力。腾讯称内部盲测综合能力较预览版提升超过 30%，模型已上线元宝、WorkBuddy 等应用，腾讯云 API 按输出图片计费。
+
+**来源**：[IT之家](https://www.ithome.com/1/043/296.htm)
