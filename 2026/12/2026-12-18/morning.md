@@ -25,3 +25,7 @@ Anthropic 让数千个 Claude 智能体扫描公开基因组与蛋白质结构�
 Google DeepMind 推出面向健康 AI 开发者的开放多模态嵌入模型 EmbeddingGemma for Biomedicine，把医学影像、临床文本和单细胞基因表达映射到同一向量空间。模型可按需只加载文本或文本加图像编码器，压缩后的端侧版本小于 200MB，便于医院在本地做私有检索与 RAG，敏感数据不必外传。
 
 **来源**：[Google Blog](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
+
+## 5. 上海印发「人工智能+消费」行动方案，目标指向 2028 年
+
+上海市商务委等部门印发《加快上海市“人工智能+消费”发展行动方案（2026-2028年）》，提出扩大智能终端、具身智能和智慧服务等新型消费供给。方案还涉及 AI 手机与眼镜、消费级机器人、L3 与 L4 级自动驾驶量产应用，以及算力券、语料券、模型券等支持政策。
