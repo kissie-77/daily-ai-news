@@ -4,15 +4,16 @@
 >
 > 更新时间：每天北京时间 10:00 左右。
 
-目前共收录 **22** 天、**103** 条新闻。
+目前共收录 **23** 天、**109** 条新闻。
 
 ## 目录
 
 <details open>
-<summary><strong>2026-12</strong>（17 天，84 条）</summary>
+<summary><strong>2026-12</strong>（18 天，90 条）</summary>
 
 | 日期 | 条数 | 当日新闻 |
 | --- | ---: | --- |
+| [2026-12-18](2026/12/2026-12-18/morning.md) | 6 | Mistral 发布 Mistral 5 Nano 与 Flash 两款开放权重模型；腾讯混元发布 Hy Image 3.5，2K 生图 API 每张 0.20 元；Anthropic 公布数百条 AI 生物学猜想，设最高 1 亿美元验证资助；Google 发布生物医学嵌入模型 EmbeddingGemma，可在院内离线运行；上海印发「人工智能+消费」行动方案，目标指向 2028 年；ElevenLabs 推出首个唇形同步模型 Eleven Lipsync |
 | [2026-12-17](2026/12/2026-12-17/morning.md) | 3 | 火山引擎发布 Seedance 2.6，豆包日均 Token 调用达 400 万亿；Google 发布网络安全模型 Gemini Titanium，仅向审核伙伴开放；Replit 收购开源编程智能体 Cline，承诺继续 Apache 2.0 开源 |
 | [2026-12-16](2026/12/2026-12-16/morning.md) | 6 | 谷歌发布音乐模型 Lyria 4，哼唱也能生成完整歌曲；国行 Apple 智能正式上线，Siri 等入口可调用阿里千问；阿里发布世界模型 HappyOyster 1.5，文字指令约 1 秒改画面；英伟达正式发布开源决策模型 Nemotron 3.5 Decision；Claude Code 上线双向语音对话 Beta，口述需求即可改代码；OpenAI 研究：模型动态改写利用代码，NGINX 漏洞利用次次成功 |
 | [2026-12-15](2026/12/2026-12-15/morning.md) | 6 | DeepSeek 更新 V4.1-Flash-1214，英伟达与昇腾联合训练、价格不变；OpenAI 推出 Skydive，ChatGPT 可实时看屏操控 Mac；谷歌个人版 Gemini agent 在四国免费上线，可主动提醒并后台办事；腾讯混元发布语音识别模型 Hy ASR 3.0，覆盖九大汉语方言区；字节跳动发布 Seed3D 3.0，1 至 6 张图生成可精修的 3D 模型；Anthropic 为 Claude Enterprise 上线 Auto 模型路由，按任务自动选模型 |
