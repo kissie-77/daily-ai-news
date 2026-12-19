@@ -17,3 +17,5 @@ GPT-Live-1.2 把实时视频加入 ChatGPT 语音模式，用户说话、打断�
 ## 3. EFF 呼吁谷歌允许所有人关闭搜索 AI，并推出去 AI 浏览器扩展
 
 电子前哨基金会（EFF）呼吁谷歌让所有用户都能关闭搜索中的 AI 概览，背景是谷歌此前与美国 FTC 达成 10 亿美元和解、允许学校关闭 AI 功能，而普通用户仍无此选项。EFF 同时推出免费扩展 Just the Links，可移除 Google 和 Bing 搜索结果中的 AI 概览与 AI 模式，并称不收集或分享用户数据。
+
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
