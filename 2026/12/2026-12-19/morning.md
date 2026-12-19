@@ -5,3 +5,7 @@
 ## 1. OpenAI 发布 GPT-Live-1.2，ChatGPT 语音模式升级为全双工实时视频
 
 GPT-Live-1.2 把实时视频加入 ChatGPT 语音模式，用户说话、打断或移动摄像头时，模型都能持续观看画面并作出回应，先面向 Plus、Pro、Business 和 Enterprise 用户在 iOS 与 Android 推出，API 同步上线。OpenAI 称其在多项视频理解与语音基准中领先或持平此前最佳，遇到复杂推理还会转交 GPT-5.6 Thinking，并在后台继续处理。
+
+**来源**：[OpenAI](https://openai.com/index/introducing-gpt-live-1-2/)
+
+## 2. 机器人公司 Persim Labs 结束隐身，种子轮融资 1200 万美元做仿真具身智能
