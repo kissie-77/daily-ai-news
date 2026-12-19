@@ -4,15 +4,16 @@
 >
 > 更新时间：每天北京时间 10:00 左右。
 
-目前共收录 **23** 天、**109** 条新闻。
+目前共收录 **24** 天、**115** 条新闻。
 
 ## 目录
 
 <details open>
-<summary><strong>2026-12</strong>（18 天，90 条）</summary>
+<summary><strong>2026-12</strong>（19 天，96 条）</summary>
 
 | 日期 | 条数 | 当日新闻 |
 | --- | ---: | --- |
+| [2026-12-19](2026/12/2026-12-19/morning.md) | 6 | OpenAI 发布 GPT-Live-1.2，ChatGPT 语音模式升级为全双工实时视频；机器人公司 Persim Labs 结束隐身，种子轮融资 1200 万美元做仿真具身智能；EFF 呼吁谷歌允许所有人关闭搜索 AI，并推出去 AI 浏览器扩展；Anthropic 股价涨 12% 创新高，市值冲破 2 万亿美元跻身全球第七；地平线星空 Starry 6P 舱驾融合芯片量产落地，风云 T9L 全球首搭；OpenAI 研究称智能体承担越来越多研究决策，人类监督需重新测量 |
 | [2026-12-18](2026/12/2026-12-18/morning.md) | 6 | Mistral 发布 Mistral 5 Nano 与 Flash 两款开放权重模型；腾讯混元发布 Hy Image 3.5，2K 生图 API 每张 0.20 元；Anthropic 公布数百条 AI 生物学猜想，设最高 1 亿美元验证资助；Google 发布生物医学嵌入模型 EmbeddingGemma，可在院内离线运行；上海印发「人工智能+消费」行动方案，目标指向 2028 年；ElevenLabs 推出首个唇形同步模型 Eleven Lipsync |
 | [2026-12-17](2026/12/2026-12-17/morning.md) | 3 | 火山引擎发布 Seedance 2.6，豆包日均 Token 调用达 400 万亿；Google 发布网络安全模型 Gemini Titanium，仅向审核伙伴开放；Replit 收购开源编程智能体 Cline，承诺继续 Apache 2.0 开源 |
 | [2026-12-16](2026/12/2026-12-16/morning.md) | 6 | 谷歌发布音乐模型 Lyria 4，哼唱也能生成完整歌曲；国行 Apple 智能正式上线，Siri 等入口可调用阿里千问；阿里发布世界模型 HappyOyster 1.5，文字指令约 1 秒改画面；英伟达正式发布开源决策模型 Nemotron 3.5 Decision；Claude Code 上线双向语音对话 Beta，口述需求即可改代码；OpenAI 研究：模型动态改写利用代码，NGINX 漏洞利用次次成功 |
