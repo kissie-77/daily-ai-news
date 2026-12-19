@@ -21,3 +21,5 @@ GPT-Live-1.2 把实时视频加入 ChatGPT 语音模式，用户说话、打断�
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
 
 ## 4. Anthropic 股价涨 12% 创新高，市值冲破 2 万亿美元跻身全球第七
+
+Anthropic 股价单日上涨 12% 创历史新高，市值首次突破 2 万亿美元，超过 Meta 成为全球市值第七大上市公司。报道称其股价自 3 月上市以来已涨至约 4 倍，增长动力来自企业 AI 智能体与编程工具的采用。
