@@ -21,3 +21,7 @@ Meta 推出约300亿参数的稠密多模态模型 Muse Glimmer 1.5，主打本�
 **来源**：[Meta AI](https://research.meta.ai/blog/muse-glimmer-1-5)
 
 ## 4. 英伟达发布 Nemotron-Labs Cascade-3，300 亿参数 MoE 面向智能体编程
+
+英伟达发布开放模型 Nemotron-Labs Cascade-3，总参数约300亿、每 token 激活约30亿，采用混合专家架构并支持约104万 token 上下文。模型经 Cascade 强化学习与多领域同策略蒸馏后训练，权重已在 Hugging Face 以 OpenMDW 1.1 许可发布。
+
+**来源**：[Hugging Face](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
