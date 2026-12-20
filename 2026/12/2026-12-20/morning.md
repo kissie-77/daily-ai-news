@@ -13,3 +13,7 @@
 Anthropic 宣布，自下一代 Opus 模型起将拦截涉及大语言模型预训练数据、分词器、架构、优化器与缩放规律的研究请求，且不分模型规模。被拦截的工作会回退到较早的 Claude 模型，公司同时表示自 Fable 5.2 起已在训练侧放缓公开模型在 AI 研发上的能力增长。
 
 **来源**：[AI Frontier Post](https://aifrontierpost.com/articles/anthropic-next-opus-blocks-pretraining-research-dec18/)
+
+## 3. Meta 发布 Muse Glimmer 1.5，300 亿参数模型可在单张消费级显卡运行
+
+Meta 推出约300亿参数的稠密多模态模型 Muse Glimmer 1.5，主打本地智能体与编程任务，可在配备单张消费级显卡的 Mac 或 PC 上运行。该模型提供全精度权重与两种量化版本，配合 4 位 KV 缓存量化时，32GB 内存即可容纳百万 token 上下文。
