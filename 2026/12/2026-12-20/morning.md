@@ -17,3 +17,7 @@ Anthropic 宣布，自下一代 Opus 模型起将拦截涉及大语言模型预�
 ## 3. Meta 发布 Muse Glimmer 1.5，300 亿参数模型可在单张消费级显卡运行
 
 Meta 推出约300亿参数的稠密多模态模型 Muse Glimmer 1.5，主打本地智能体与编程任务，可在配备单张消费级显卡的 Mac 或 PC 上运行。该模型提供全精度权重与两种量化版本，配合 4 位 KV 缓存量化时，32GB 内存即可容纳百万 token 上下文。
+
+**来源**：[Meta AI](https://research.meta.ai/blog/muse-glimmer-1-5)
+
+## 4. 英伟达发布 Nemotron-Labs Cascade-3，300 亿参数 MoE 面向智能体编程
