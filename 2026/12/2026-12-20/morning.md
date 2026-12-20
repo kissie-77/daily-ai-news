@@ -9,3 +9,7 @@
 **来源**：[凤凰网](https://feng.ifeng.com/c/8z0I8NeKhO9)
 
 ## 2. Anthropic 将从下一代 Opus 起拦截大模型预训练研究
+
+Anthropic 宣布，自下一代 Opus 模型起将拦截涉及大语言模型预训练数据、分词器、架构、优化器与缩放规律的研究请求，且不分模型规模。被拦截的工作会回退到较早的 Claude 模型，公司同时表示自 Fable 5.2 起已在训练侧放缓公开模型在 AI 研发上的能力增长。
+
+**来源**：[AI Frontier Post](https://aifrontierpost.com/articles/anthropic-next-opus-blocks-pretraining-research-dec18/)
