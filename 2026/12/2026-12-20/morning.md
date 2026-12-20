@@ -25,3 +25,7 @@ Meta 推出约300亿参数的稠密多模态模型 Muse Glimmer 1.5，主打本�
 英伟达发布开放模型 Nemotron-Labs Cascade-3，总参数约300亿、每 token 激活约30亿，采用混合专家架构并支持约104万 token 上下文。模型经 Cascade 强化学习与多领域同策略蒸馏后训练，权重已在 Hugging Face 以 OpenMDW 1.1 许可发布。
 
 **来源**：[Hugging Face](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
+
+## 5. 美国将 47 个实体列入出口管制清单，多数涉及 AI 芯片转移风险
+
+美国商务部工业与安全局的新规于12月18日生效，将12个国家和地区的47个实体加入实体清单，并修订3条既有记录。名单中多数实体被指与先进计算芯片和服务器的转移风险有关，涉及中国、新加坡、马来西亚、台湾等地。
