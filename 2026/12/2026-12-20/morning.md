@@ -29,3 +29,7 @@ Meta 推出约300亿参数的稠密多模态模型 Muse Glimmer 1.5，主打本�
 ## 5. 美国将 47 个实体列入出口管制清单，多数涉及 AI 芯片转移风险
 
 美国商务部工业与安全局的新规于12月18日生效，将12个国家和地区的47个实体加入实体清单，并修订3条既有记录。名单中多数实体被指与先进计算芯片和服务器的转移风险有关，涉及中国、新加坡、马来西亚、台湾等地。
+
+**来源**：[Anadolu Agency](https://www.aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195)
+
+## 6. 腾讯 WorkBuddy 内置接入阿里 Qwen4-Max，订阅用户优先调用
