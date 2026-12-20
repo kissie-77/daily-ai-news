@@ -33,3 +33,5 @@ Meta 推出约300亿参数的稠密多模态模型 Muse Glimmer 1.5，主打本�
 **来源**：[Anadolu Agency](https://www.aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195)
 
 ## 6. 腾讯 WorkBuddy 内置接入阿里 Qwen4-Max，订阅用户优先调用
+
+腾讯办公智能体 WorkBuddy 于12月19日宣布内置接入阿里最新一代千问大模型 Qwen4-Max，该模型拥有2.4万亿参数、原生视觉能力与百万 token 上下文。因资源紧张，现阶段由订阅用户优先调用，后续将随资源情况逐步向所有用户开放。
