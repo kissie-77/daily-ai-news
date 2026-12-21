@@ -31,3 +31,5 @@ OpenAI 将四份手稿与 Lean 形式化代码放入其公开数学仓库，称�
 DeepSeek 发布分布式文件系统 3FS 的 vnext 分支与15页系统论文，新增纠删码和通过 chunk API 直连存储服务的专用 KVCache 客户端。论文称其训练与推理集群日均服务超过100万亿 token、共存约1 EiB 数据，其中300节点专用实例以约100 PiB 固态盘承载 KV Cache，相关性能数据为公司内部生产测量。
 
 **来源**：[AI Frontier Post](https://aifrontierpost.com/articles/deepseek-3fs-vnext-exbibyte-kvcache-dec19/)
+
+## 6. 研究者披露 Gemini 对话标题曾可未登录实时获取，谷歌已修复
