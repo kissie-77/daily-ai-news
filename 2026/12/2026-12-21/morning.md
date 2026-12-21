@@ -27,3 +27,5 @@ OpenAI 将四份手稿与 Lean 形式化代码放入其公开数学仓库，称�
 **来源**：[Deal Announcements](https://dealannouncements.com/articles/dalpha-banks-krw-47b-series-a-as-behavioral-ai-model-simo-takes-shape)
 
 ## 5. DeepSeek 开源 3FS vnext，披露约100 PiB 的 KV Cache 存储集群
+
+DeepSeek 发布分布式文件系统 3FS 的 vnext 分支与15页系统论文，新增纠删码和通过 chunk API 直连存储服务的专用 KVCache 客户端。论文称其训练与推理集群日均服务超过100万亿 token、共存约1 EiB 数据，其中300节点专用实例以约100 PiB 固态盘承载 KV Cache，相关性能数据为公司内部生产测量。
