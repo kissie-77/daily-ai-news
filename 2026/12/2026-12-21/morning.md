@@ -33,3 +33,5 @@ DeepSeek 发布分布式文件系统 3FS 的 vnext 分支与15页系统论文，
 **来源**：[AI Frontier Post](https://aifrontierpost.com/articles/deepseek-3fs-vnext-exbibyte-kvcache-dec19/)
 
 ## 6. 研究者披露 Gemini 对话标题曾可未登录实时获取，谷歌已修复
+
+安全研究者 Paul Koeck 披露，Gemini 的实时通知服务 Punctual 曾把每用户通知的所有者误设为公开，移除账号过滤后，未登录也能订阅到其他用户的对话标题、会话标识与稳定伪名标识。谷歌已于11月19日标记修复，研究者复测确认不再收到对话事件，漏洞奖励为31337美元。
