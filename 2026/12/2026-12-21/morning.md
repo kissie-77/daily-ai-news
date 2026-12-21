@@ -25,3 +25,5 @@ OpenAI 将四份手稿与 Lean 形式化代码放入其公开数学仓库，称�
 韩国 AI 初创公司 Dalpha 于12月20日宣布完成470亿韩元 A 轮融资，累计融资达603亿韩元。其行为基础模型 SIMO 可根据初始状态与行动逐步预测个人和社会反应，公司计划将其用于零售选址、定价与消费产品上市等场景，并与 KAIST 等机构开展联合研究。
 
 **来源**：[Deal Announcements](https://dealannouncements.com/articles/dalpha-banks-krw-47b-series-a-as-behavioral-ai-model-simo-takes-shape)
+
+## 5. DeepSeek 开源 3FS vnext，披露约100 PiB 的 KV Cache 存储集群
