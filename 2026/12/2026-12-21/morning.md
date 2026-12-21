@@ -13,3 +13,5 @@ OpenAI 将四份手稿与 Lean 形式化代码放入其公开数学仓库，称�
 美国参议院于12月20日凌晨一致通过出口管制立法，将 AI Overwatch Act、Chip Security Act 与 MATCH Act 的版本合并推进。法案拟让国会对先进芯片出口拥有更大话语权，要求企业追踪芯片以打击走私，并推动盟友限制向中国出售更多芯片制造设备，下一步交众议院审议。
 
 **来源**：[Nikkei Asia](https://asia.nikkei.com/economy/trade-war/us-senate-passes-export-control-legislation-amid-nvidia-concerns)
+
+## 3. 华为盘古重写三大核心算子，昇腾上最高加速约3.5倍并开源
