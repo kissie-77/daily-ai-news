@@ -15,3 +15,5 @@ OpenAI 将四份手稿与 Lean 形式化代码放入其公开数学仓库，称�
 **来源**：[Nikkei Asia](https://asia.nikkei.com/economy/trade-war/us-senate-passes-export-control-legislation-amid-nvidia-concerns)
 
 ## 3. 华为盘古重写三大核心算子，昇腾上最高加速约3.5倍并开源
+
+华为盘古团队开源升级版算子库，把 Indexer、SFA 与 mHC 三个主流大模型核心算子在昇腾生态上重写，Atlas A3 上相较原有实现取得约2至3.5倍加速。团队通过重新分配 Cube 与 Vector 的计算任务、减少数据搬运来优化，其中 mHC 在昇腾950上相对三段式 FP32 方案加速达3.34倍。
