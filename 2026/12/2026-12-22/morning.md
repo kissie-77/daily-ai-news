@@ -5,3 +5,7 @@
 ## 1. OpenAI 推出 Voyager 计划，首款模型 GPT-Ada 只向受邀机构开放
 
 OpenAI 于12月21日宣布 Voyager 计划，让少数企业和研究机构提前使用尚未公开发布的前沿模型，首款为 GPT-Ada，可通过 Codex、API 和合作平台调用，不进入 ChatGPT。公司称其能按文字规格从零设计64位 RISC-V 处理器核心，也参与了机器人控制、游戏与软件工程等任务，暂未公布价格和公开发布时间。
+
+**来源**：[Tested Intelligence](https://testedintelligence.com/openai-voyager-gpt-ada/)
+
+## 2. Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，定价不变
