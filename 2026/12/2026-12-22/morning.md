@@ -17,3 +17,5 @@ Anthropic 于12月21日发布 Claude Opus 5.6 和 Sonnet 5.6，API 价格与上�
 ## 3. OpenAI 发布 GPT-6.2 Cyber，仅向 Daybreak Red 客户开放
 
 OpenAI 于12月21日推出网络安全专用模型 GPT-6.2 Cyber，称其是公司迄今发现漏洞、修复缺陷并检验自身补丁最强的模型，先向部分 Daybreak Red 客户开放，也可经 Amazon Bedrock 使用。公司公布的 ExploitBench Plus 成功率为82.7%，模型还能在无源代码时直接修补已编译软件与设备固件，相关数据为厂商自测。
+
+**来源**：[The Register](https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047)
