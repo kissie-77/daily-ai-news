@@ -13,3 +13,5 @@ OpenAI 于12月21日宣布 Voyager 计划，让少数企业和研究机构提前
 Anthropic 于12月21日发布 Claude Opus 5.6 和 Sonnet 5.6，API 价格与上一代相同，分别为每百万 token 输入/输出4/20美元和2/10美元，Sonnet 5.6 成为免费版默认模型。两款模型强化了编程、视觉与空间感知，并新增可按指令创建和修改3D模型的 Claude 3D Builds，Opus 5.6 还会对大模型预训练研究请求做拦截转接。
 
 **来源**：[MacRumors](https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/)
+
+## 3. OpenAI 发布 GPT-6.2 Cyber，仅向 Daybreak Red 客户开放
