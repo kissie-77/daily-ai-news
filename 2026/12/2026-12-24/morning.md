@@ -33,3 +33,5 @@ Figure AI 推出名为 The Loop 的研究设施，400 台人形机器人全天�
 **来源**：[Dexerto](https://www.dexerto.com/entertainment/robotics-company-puts-400-humanoid-robots-in-a-warehouse-to-wash-dishes-24-7-3439116/)
 
 ## 6. 《自然》研究估算 2025 年学术论文含逾 12 万条 AI 幻觉引用
+
+康奈尔大学等机构在《自然》发表研究，核查 arXiv、bioRxiv、SSRN 与 PubMed Central 中约 1.11 亿条引用，估算 2025 年仅这四个库就出现约 128193 条指向不存在论文的幻觉引用。研究称这类引用在 2022 年末大模型普及后明显上升，且近半数进入同行评审后的正式发表版本。
