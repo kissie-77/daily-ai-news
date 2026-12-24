@@ -29,3 +29,7 @@ OpenAI 首席执行官萨姆·奥特曼呼吁美国政府新设联邦机构，�
 ## 5. Figure 启用 400 台人形机器人真机强化学习设施
 
 Figure AI 推出名为 The Loop 的研究设施，400 台人形机器人全天在家庭式水槽与洗碗机工位上练习洗碗和摆放餐具。所有机器人每 5 分钟上传成功与失败经验，公司据此微调模型，再把更新后的策略无线下发整个机队；Figure 尚未公布成功率等实验结果。
+
+**来源**：[Dexerto](https://www.dexerto.com/entertainment/robotics-company-puts-400-humanoid-robots-in-a-warehouse-to-wash-dishes-24-7-3439116/)
+
+## 6. 《自然》研究估算 2025 年学术论文含逾 12 万条 AI 幻觉引用
