@@ -9,3 +9,7 @@
 **来源**：[METR](https://metr.substack.com/p/2026-12-22-anthropic-control-assessment)
 
 ## 2. 奥特曼提议设立美国联邦 AI 安全监管机构
+
+OpenAI 首席执行官萨姆·奥特曼呼吁美国政府新设联邦机构，专门监管少数最先进、可能造成灾难性危害的 AI 系统。该机构应设定共同的能力上限，超出上限须满足安全论证要求，并可检查受监管实验室的开发活动；奥特曼还提出，未来可能需要限制 AI 相对人类的智能水平。
+
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
