@@ -13,3 +13,7 @@
 OpenAI 首席执行官萨姆·奥特曼呼吁美国政府新设联邦机构，专门监管少数最先进、可能造成灾难性危害的 AI 系统。该机构应设定共同的能力上限，超出上限须满足安全论证要求，并可检查受监管实验室的开发活动；奥特曼还提出，未来可能需要限制 AI 相对人类的智能水平。
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
+
+## 3. 智谱开放 GLM-5.4 的 754B 权重，许可设商用门槛
+
+智谱于 12 月 23 日在 Hugging Face 放出 GLM-5.4 的约 7540 亿参数 MXFP8 权重，文件约 780GB，支持 SGLang、vLLM 等部署框架。其自定义许可允许商用，但经营模型即服务且连续 12 个月总收入超过 10 亿美元的主体，商用前须通过 Z.AI 的安全审查。
