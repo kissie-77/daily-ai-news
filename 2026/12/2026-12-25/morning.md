@@ -9,3 +9,5 @@
 **来源**：[GPUJournal](https://gpujournal.ai/story/tencent-hy4-1-flash-open-weights-dec-24)
 
 ## 2. Mistral 只升级 Vibe Harness，Nano 编程指数涨 11 分
+
+Mistral 在 Mistral 5 发布一周后更新编程智能体 Vibe 的 Harness，模型权重保持不变。其公布的 Artificial Analysis Coding Agent Index 分数中，Mistral 5 Nano 从 31 升至 42，Flash 从 43 升至 47，显示上下文、工具与重试等外围工程对智能体表现影响显著。
