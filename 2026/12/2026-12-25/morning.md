@@ -19,3 +19,5 @@ Mistral 在 Mistral 5 发布一周后更新编程智能体 Vibe 的 Harness，�
 OpenAI 推出专为文本生成音频训练的新模型，用户可在 ChatGPT 和 Codex 中用文字描述并分层生成音效、环境音、器乐与合成语音。功能面向所有付费 ChatGPT 计划的网页和桌面端开放，暂不支持独立歌曲、歌词演唱、声音克隆，也尚未提供 API。
 
 **来源**：[Neowin](https://www.neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users/)
+
+## 4. 亮源新创发布 LightManip-0，同一 API 跨三种双臂机器人
