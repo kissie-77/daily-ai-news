@@ -5,3 +5,7 @@
 ## 1. 腾讯混元开源 Hy4.1 Flash，220B 总参每 token 约激活 12B
 
 腾讯混元 12 月 24 日发布 Hy4.1 Flash 开放权重，提供 BF16 与 INT4 版本，支持图文输入和 100 万 token 上下文。腾讯自报其在 OSWorld 2.1 电脑操作任务上成功率达 74.9%，云端 API 定价与 Hy4 Flash 保持一致；权重采用腾讯 Hy 许可，大型模型服务商用前需留意附加条款。
+
+**来源**：[GPUJournal](https://gpujournal.ai/story/tencent-hy4-1-flash-open-weights-dec-24)
+
+## 2. Mistral 只升级 Vibe Harness，Nano 编程指数涨 11 分
