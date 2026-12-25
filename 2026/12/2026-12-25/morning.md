@@ -13,3 +13,5 @@
 Mistral 在 Mistral 5 发布一周后更新编程智能体 Vibe 的 Harness，模型权重保持不变。其公布的 Artificial Analysis Coding Agent Index 分数中，Mistral 5 Nano 从 31 升至 42，Flash 从 43 升至 47，显示上下文、工具与重试等外围工程对智能体表现影响显著。
 
 **来源**：[AI Tamer](https://aitamer.news/posts/mistral-vibe-harness-update-lifts-mistral-5-nano-flash-coding-scores/)
+
+## 3. OpenAI 为 ChatGPT 与 Codex 加入立体声声音生成
