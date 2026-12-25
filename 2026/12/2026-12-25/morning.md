@@ -31,3 +31,5 @@ OpenAI 推出专为文本生成音频训练的新模型，用户可在 ChatGPT �
 谷歌更新 Gemini Helium 公告，称面向授权防御工作的 Helium for cyber 已向所有获批的 Fairwind Program 账户开放，可通过 Gemini for business API 调用。谷歌自报其在 CWE-bench v2 漏洞补丁任务上 Pass@1 为 70.5%，但尚未公布该安全版本单独定价，公众也无法直接使用。
 
 **来源**：[Midnight AI](https://www.midnightai.dev/2026/12/gemini-helium-cyber-fairwind.html)
+
+## 6. 行之途完成超 6000 万元股权加债权融资，扩社区无人配送
