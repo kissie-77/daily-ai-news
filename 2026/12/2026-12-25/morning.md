@@ -15,3 +15,5 @@ Mistral 在 Mistral 5 发布一周后更新编程智能体 Vibe 的 Harness，�
 **来源**：[AI Tamer](https://aitamer.news/posts/mistral-vibe-harness-update-lifts-mistral-5-nano-flash-coding-scores/)
 
 ## 3. OpenAI 为 ChatGPT 与 Codex 加入立体声声音生成
+
+OpenAI 推出专为文本生成音频训练的新模型，用户可在 ChatGPT 和 Codex 中用文字描述并分层生成音效、环境音、器乐与合成语音。功能面向所有付费 ChatGPT 计划的网页和桌面端开放，暂不支持独立歌曲、歌词演唱、声音克隆，也尚未提供 API。
