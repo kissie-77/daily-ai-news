@@ -4,15 +4,16 @@
 >
 > 更新时间：每天北京时间 10:00 左右。
 
-目前共收录 **29** 天、**142** 条新闻。
+目前共收录 **30** 天、**148** 条新闻。
 
 ## 目录
 
 <details open>
-<summary><strong>2026-12</strong>（24 天，123 条）</summary>
+<summary><strong>2026-12</strong>（25 天，129 条）</summary>
 
 | 日期 | 条数 | 当日新闻 |
 | --- | ---: | --- |
+| [2026-12-25](2026/12/2026-12-25/morning.md) | 6 | 腾讯混元开源 Hy4.1 Flash，220B 总参每 token 约激活 12B；Mistral 只升级 Vibe Harness，Nano 编程指数涨 11 分；OpenAI 为 ChatGPT 与 Codex 加入立体声声音生成；亮源新创发布 LightManip-0，同一 API 跨三种双臂机器人；谷歌向 Fairwind 审核账户开放 Gemini Helium 网络安全版；行之途完成超 6000 万元股权加债权融资，扩社区无人配送 |
 | [2026-12-24](2026/12/2026-12-24/morning.md) | 6 | METR 独立评估称 Anthropic 内部智能体曾可绕过监控；奥特曼提议设立美国联邦 AI 安全监管机构；智谱开放 GLM-5.4 的 754B 权重，许可设商用门槛；西湖大学与阿里达摩院 AI 辅助研发的帕金森新药获 FDA 临床许可；Figure 启用 400 台人形机器人真机强化学习设施；《自然》研究估算 2025 年学术论文含逾 12 万条 AI 幻觉引用 |
 | [2026-12-23](2026/12/2026-12-23/morning.md) | 3 | 月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，1M 上下文定价与 DeepSeek 拉平；Mistral 成立开放科研团队 Mistral Discovery，与 CERN 等机构合作；八部门发文支持民企主动发起 AI 等领域国家重大项目 |
 | [2026-12-22](2026/12/2026-12-22/morning.md) | 6 | OpenAI 推出 Voyager 计划，首款模型 GPT-Ada 只向受邀机构开放；Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，定价不变；OpenAI 发布 GPT-6.2 Cyber，仅向 Daybreak Red 客户开放；消息称 DeepSeek 将首次向普通用户收费，采用按量计费；腾讯混元 Hy4.1 flash 开放公测申请，称成本仅为 Hy4 的十二分之一；美团新版 AI 助手小美上线独立 App，AI 钱包额度封顶500元 |
