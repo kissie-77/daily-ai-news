@@ -21,3 +21,5 @@ OpenAI 推出专为文本生成音频训练的新模型，用户可在 ChatGPT �
 **来源**：[Neowin](https://www.neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users/)
 
 ## 4. 亮源新创发布 LightManip-0，同一 API 跨三种双臂机器人
+
+亮源新创 12 月 24 日发布通用机器人操作模型 LightManip-0，将视觉、具身规划与离散动作放入同一自回归序列，并开放 API 早期测试。公司称模型无需针对任务微调，在三款双臂机器人上零样本平均成功率为 43.8%，高于其列出的最强基线 19.9%。
