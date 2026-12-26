@@ -9,3 +9,7 @@
 **来源**：[IT之家](https://www.ithome.com/1/047/767.htm)
 
 ## 2. Perplexity 年化收入突破10亿美元，转型云端 Agent 公司
+
+据报道，Perplexity 年化收入已于11月突破10亿美元，营收涨至去年同期的4.5倍，其中近一半来自企业客户。其今年推出的云端 Agent「Computer」可自行拆任务、选模型、调工具并交付成品，公司定位正从答案引擎转向工作 Agent。
+
+**来源**：[微信公众号](https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA==&mid=2247518496&idx=1&sn=0ee06aa4b31919533067e0b8030140f9)
