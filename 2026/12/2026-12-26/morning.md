@@ -25,3 +25,7 @@
 Jina AI 发布 jina-embeddings-v5.1-omni 的 nano（0.95B）与 small（1.56B）两个版本，可将文本、图像、视觉文档、视频和音频编码进同一向量空间。两版架构与参数量不变，但视频检索均分分别提高12.0分和8.4分，且文本向量与旧版逐字节一致，现有文本索引可继续使用。
 
 **来源**：[微信公众号](https://mp.weixin.qq.com/s?__biz=MzkyODIxMjczMA==&mid=2247503725&idx=1&sn=756e6ec919b39636f9d3500fb1149c20)
+
+## 5. 英伟达开源 nano-code2video，515个智能体生成可编辑3D场景
+
+英伟达研究员宣布开源 AI 智能体 nano-code2video，可通过代码生成可编辑的3D场景，并配套开源 nano-skill 技能。演示中515个智能体连续运行33小时在 Blender 中搭建拉力赛车，消耗约62.8亿 token；团队称 nano-skill 可在不牺牲画质下大幅降低词元费用与代码量。
