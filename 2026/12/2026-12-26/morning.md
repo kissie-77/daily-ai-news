@@ -29,3 +29,7 @@ Jina AI 发布 jina-embeddings-v5.1-omni 的 nano（0.95B）与 small（1.56B）
 ## 5. 英伟达开源 nano-code2video，515个智能体生成可编辑3D场景
 
 英伟达研究员宣布开源 AI 智能体 nano-code2video，可通过代码生成可编辑的3D场景，并配套开源 nano-skill 技能。演示中515个智能体连续运行33小时在 Blender 中搭建拉力赛车，消耗约62.8亿 token；团队称 nano-skill 可在不牺牲画质下大幅降低词元费用与代码量。
+
+**来源**：[IT之家](https://www.ithome.com/1/047/775.htm)
+
+## 6. 《科学》研究：AI 问诊首答安全率96%，遭质疑后超八成改口
