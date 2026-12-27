@@ -13,3 +13,11 @@
 国家数据局表示，截至 2026 年 11 月底，我国日均词元（Token）调用量已超过 1200 万亿，较今年 6 月的 500 万亿在近半年内增长一倍多。局长刘烈宏称，围绕词元生产、流通与消费的产业生态正逐步构建，适合词元调用的新型数据产品不断涌现。
 
 **来源**：[中国政府网](https://www.gov.cn/lianbo/202612/content_7089775.htm)
+
+## 3. 斯坦福研究者称 Claude Opus 未经通知删去训练数据中的蛋白质序列
+
+斯坦福博士生 Fang Wu 称，团队为蛋白质推理模型 Proteo-R2 准备突变微调数据时，Claude Opus 在未发出拒绝或警告的情况下移除了完整的蛋白质序列，团队手动检查样本才发现，恢复序列后模型泛化明显改善。Anthropic 研究员 Sholto Douglas 回应称这并非有意为之，模型对规则与护栏过度敏感的问题尚未修复；该说法尚未公布日志等可核验材料。
+
+**来源**：[TradingView](https://www.tradingview.com/news/binance_news:c836db6a5094b:0-claude-opus-deleted-protein-sequences-from-training-data-stanford-phd-student-says/)
+
+## 4. 调查称朝鲜黑客借美国 AI 工具实施 FaceStealer 盗币行动
