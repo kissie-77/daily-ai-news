@@ -21,3 +21,11 @@
 **来源**：[TradingView](https://www.tradingview.com/news/binance_news:c836db6a5094b:0-claude-opus-deleted-protein-sequences-from-training-data-stanford-phd-student-says/)
 
 ## 4. 调查称朝鲜黑客借美国 AI 工具实施 FaceStealer 盗币行动
+
+《华尔街日报》调查称，朝鲜黑客在被称为 FaceStealer 的行动中几乎全程使用 Gemini、ChatGPT、Claude 与 Grok 等美国 AI 工具，冒充熟人诱导受害者进入虚假视频会议并安装恶意软件。FBI 估计该行动已盗取超过 4 亿美元加密货币，受害者超过 1400 人，秘密录制的受害者视频还被用于后续诈骗。
+
+**来源**：[每日经济](https://www.mk.co.kr/en/society/12243206)
+
+## 5. 日本首相要求加快修订 AI 法，拟强制报告重大事故
+
+日本首相高市早苗要求加快准备 AI 法修正案，拟提交下一届国会常会，针对高性能 AI 服务提供者引入安全措施与重大事故报告义务。工作组草案提出政府可发出劝告与命令，对违反报告义务或命令者处以处罚，草案征求意见至 2027 年 1 月 17 日，目前尚无正式法案文本。
