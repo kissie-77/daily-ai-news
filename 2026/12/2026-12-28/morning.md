@@ -13,3 +13,7 @@
 十四届全国人大常委会第二十六次会议 12 月 28 日至 31 日在北京举行，议程包括审议国务院提请的人工智能法草案，这是我国首部 AI 专门法律草案首次进入常委会审议。草案具体条文尚未公布，适用范围与罚则等内容外界仍无法确认。按立法程序，列入议程的法律案一般经三次审议后才交付表决，本次属于一审。
 
 **来源**：[SolunoxWings](https://news.solunoxwings.com/zh-hans/articles/china-draft-ai-law-npc-standing-committee-first-reading/)
+
+## 3. 谷歌 DeepMind 为 Gemini Carbon 与 Neon 上线密码分析安全护栏
+
+谷歌 DeepMind 12 月 27 日宣布，已开始为其最新 Gemini 模型 Carbon 和 Neon 部署专用安全措施，防止模型被用于破解广泛使用的加密方案。公司还将更新生成式 AI 禁止使用政策，更明确地禁止利用其模型削弱主流加密软件的安全性。同时，防御方仍可使用 Gemini 将代码迁移到后量子密码体系，并为软件加固加密库。
