@@ -9,3 +9,7 @@
 **来源**：[Channel News Asia](https://www.channelnewsasia.com/world/us-trump-chip-export-control-bill-law-6738721)
 
 ## 2. 全国人大常委会今起审议人工智能法草案，条文尚未公布
+
+十四届全国人大常委会第二十六次会议 12 月 28 日至 31 日在北京举行，议程包括审议国务院提请的人工智能法草案，这是我国首部 AI 专门法律草案首次进入常委会审议。草案具体条文尚未公布，适用范围与罚则等内容外界仍无法确认。按立法程序，列入议程的法律案一般经三次审议后才交付表决，本次属于一审。
+
+**来源**：[SolunoxWings](https://news.solunoxwings.com/zh-hans/articles/china-draft-ai-law-npc-standing-committee-first-reading/)
