@@ -29,3 +29,7 @@ DeepSeek 面向开发者的 Agent 运行框架 Harness 于 12 月 27 日在 GitH
 ## 5. SK 海力士提前量产 8 层 32GB HBM4E，面向 AI 加速器
 
 SK 海力士 12 月 27 日宣布已完成第七代高带宽内存 HBM4E 的开发，并提前启动量产，首批为 8 层堆叠、容量 32GB 的产品。该产品每引脚数据传输速率超过 16Gbps，能效较上一代 HBM4 提升 20% 以上。公司表示提前量产有助于向全球客户提供量产级样品，加快产品验证与系统优化。
+
+**来源**：[The Korea Times](https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e)
+
+## 6. 趋动科技完成数亿元 B+ 轮融资，国开装备基金领投
