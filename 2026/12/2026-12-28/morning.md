@@ -17,3 +17,7 @@
 ## 3. 谷歌 DeepMind 为 Gemini Carbon 与 Neon 上线密码分析安全护栏
 
 谷歌 DeepMind 12 月 27 日宣布，已开始为其最新 Gemini 模型 Carbon 和 Neon 部署专用安全措施，防止模型被用于破解广泛使用的加密方案。公司还将更新生成式 AI 禁止使用政策，更明确地禁止利用其模型削弱主流加密软件的安全性。同时，防御方仍可使用 Gemini 将代码迁移到后量子密码体系，并为软件加固加密库。
+
+**来源**：[Reuters](https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/)
+
+## 4. DeepSeek Harness 0.4.0 首个候选版上线，新增会话全文搜索
