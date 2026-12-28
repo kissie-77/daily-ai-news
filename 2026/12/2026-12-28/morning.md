@@ -33,3 +33,5 @@ SK 海力士 12 月 27 日宣布已完成第七代高带宽内存 HBM4E 的开�
 **来源**：[The Korea Times](https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e)
 
 ## 6. 趋动科技完成数亿元 B+ 轮融资，国开装备基金领投
+
+AI 算力池化软件商趋动科技完成数亿元人民币 B+ 轮融资，由普罗资本旗下国开装备基金领投，Prosperity7、元禾重元、高瓴创投等老股东跟投，资金将用于新产品研发与市场化运营。公司成立于北京，主攻数据中心级 AI 加速器虚拟化与资源池化软件，旗舰产品为猎户座 OrionX AI 计算平台。本轮具体金额与估值未披露，这也是公司今年继 A+ 轮、B 轮之后的第三轮融资。
