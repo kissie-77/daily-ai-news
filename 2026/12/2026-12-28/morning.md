@@ -21,3 +21,7 @@
 **来源**：[Reuters](https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/)
 
 ## 4. DeepSeek Harness 0.4.0 首个候选版上线，新增会话全文搜索
+
+DeepSeek 面向开发者的 Agent 运行框架 Harness 于 12 月 27 日在 GitHub 发布 0.4.0 首个候选版本 0.4.0-rc.1。新版支持对会话标题、消息正文、模型思考内容和工具调用记录进行全文搜索，方便在长任务中定位历史信息。更新还加入辅助模型配置与多目录工作区，让轻量模型处理杂务、主模型专注复杂任务，以降低算力消耗。
+
+**来源**：[凤凰网](https://feng.ifeng.com/c/8zCIeLOtmYg)
