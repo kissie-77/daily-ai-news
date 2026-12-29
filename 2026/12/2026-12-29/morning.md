@@ -21,3 +21,5 @@
 **来源**：[企航AI](https://qihangzhilian.com/article.php?id=318)
 
 ## 4. AWS 推出 Bedrock Managed Agents 预览版，托管运行 Codex 智能体循环
+
+AWS 于 12 月 28 日发布 Amazon Bedrock Managed Agents for OpenAI 预览版，在 Bedrock 上以托管方式运行 OpenAI 的 Codex 智能体框架，企业无需自建服务器即可运行长时智能体。推理与会话状态留在 Bedrock，工具执行则放在客户自己控制的计算环境中，鉴权改用 IAM 与 SigV4 签名而非 OpenAI API 密钥。预览期不另收服务费，用户仍需支付模型推理与所用 AWS 资源费用。
