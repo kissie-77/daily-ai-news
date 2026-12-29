@@ -31,3 +31,5 @@ AWS 于 12 月 28 日发布 Amazon Bedrock Managed Agents for OpenAI 预览版�
 据韩国媒体 12 月 28 日报道，SK 海力士已将下一代 3D 堆叠 DRAM 命名为 sHBM，并在清州 P&T6 封装厂安装验证设备，目标 2027 年推出样品、2030 年前后商业化。与把 HBM 与 GPU 并排放在基板上的现行方案不同，sHBM 把 DRAM 直接堆叠在计算芯片上方，以缩短传输距离、降低功耗。SK 海力士尚未公布容量、带宽等正式规格。
 
 **来源**：[Guru3D](https://www.guru3d.com/story/sk-hynix-said-to-target-2027-shbm-prototype-with-dram-stacked-directly-on-gpu-logic/)
+
+## 6. 宇树全开源 Dex5-S 灵巧手转笔与视觉遥操两项技能
