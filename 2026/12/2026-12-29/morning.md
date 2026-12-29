@@ -11,3 +11,5 @@
 ## 2. 新加坡起诉 Megaspeed，涉非法转移 576 台英伟达服务器
 
 新加坡警方 12 月 28 日在法院起诉云计算企业 Megaspeed International，指控其与 Aperia International 合谋将 576 台含英伟达 H800 芯片的服务器非法转移给 Superphi，涉案金额约 1.6184 亿美元。该公司面临两项与犯罪收益有关的指控，是这起英伟达芯片调查中第七家被起诉的公司，案件已延期至 2027 年 2 月 22 日再审。相关指控尚未在法院得到证实。
+
+**来源**：[BusinessWorld](https://www.businessworld.in/article/singapore-charges-megaspeed-over-alleged-transfer-of-161-8-mn-nvidia-servers-640202)
