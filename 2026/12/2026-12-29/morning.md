@@ -33,3 +33,5 @@ AWS 于 12 月 28 日发布 Amazon Bedrock Managed Agents for OpenAI 预览版�
 **来源**：[Guru3D](https://www.guru3d.com/story/sk-hynix-said-to-target-2027-shbm-prototype-with-dram-stacked-directly-on-gpu-logic/)
 
 ## 6. 宇树全开源 Dex5-S 灵巧手转笔与视觉遥操两项技能
+
+宇树科技 12 月 28 日宣布将灵巧手 Unitree Dex5-S 的转笔与视觉遥操两项技能全开源：转笔基于 SuperMimic 在仿真中学习人类动作，视觉遥操则无需动捕手套、仅凭普通相机即可实时驱动 22 个自由度。Dex5-S 单手 22 个自由度、重约 620 克、售价 3.99 万元起。需要注意，转笔的真机部署代码是否完整包含在开源仓库中仍有争议。
