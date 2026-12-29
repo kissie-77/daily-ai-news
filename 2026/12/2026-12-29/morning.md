@@ -27,3 +27,5 @@ AWS 于 12 月 28 日发布 Amazon Bedrock Managed Agents for OpenAI 预览版�
 **来源**：[PYMNTS](https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/)
 
 ## 5. SK 海力士启动 3D 堆叠 DRAM「sHBM」研发，目标 2027 年出样
+
+据韩国媒体 12 月 28 日报道，SK 海力士已将下一代 3D 堆叠 DRAM 命名为 sHBM，并在清州 P&T6 封装厂安装验证设备，目标 2027 年推出样品、2030 年前后商业化。与把 HBM 与 GPU 并排放在基板上的现行方案不同，sHBM 把 DRAM 直接堆叠在计算芯片上方，以缩短传输距离、降低功耗。SK 海力士尚未公布容量、带宽等正式规格。
