@@ -33,3 +33,5 @@
 **来源**：[Kimi 官方](https://www.kimi.com/news/open-model-for-science)
 
 ## 6. 甲骨文据报向博通借款最高 157 亿美元，采购 OpenAI 自研芯片
+
+据 The Information 报道，甲骨文已安排向博通借款最高 157 亿美元，用于采购 OpenAI 与博通联合开发的推理芯片 Jalapeño，并可能持有芯片后回租给 OpenAI。路透社称尚无法独立核实该报道，甲骨文此前已在文件中披露一笔最高 157 亿美元的贷款协议但未点名供应商。
