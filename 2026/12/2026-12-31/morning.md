@@ -9,3 +9,5 @@
 **来源**：[Qwen 官方博客](https://qwen.ai/blog?id=qwen-image-3.5)
 
 ## 2. 阿里发布 Qwen-Audio-4 语音系列，合成登顶 Artificial Analysis 双榜
+
+阿里同日发布 Qwen-Audio-4 系列，包括全双工实时交互 Live、语音合成 TTS 与语音识别 ASR 三款模型。TTS 可生成 138 种语言与 24 种方言并在 Artificial Analysis 合成与声音复刻榜居首，ASR 识别语言扩展至 153 种，部分后训练在自研真武 810 芯片上完成。
