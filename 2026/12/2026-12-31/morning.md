@@ -5,3 +5,7 @@
 ## 1. 阿里发布 Qwen-Image-3.5，主打百轮编辑不走样与原生透明图
 
 阿里 Qwen 团队 12 月 30 日发布图像生成与编辑模型 Qwen-Image-3.5，称连续编辑 100 轮以上，未修改区域仍能保持像素级一致。该模型一次可融合最多 10 张参考图，并能直接输出带透明通道的 RGBA 图像，目前以托管 API 形式上线、未公布开放权重。
+
+**来源**：[Qwen 官方博客](https://qwen.ai/blog?id=qwen-image-3.5)
+
+## 2. 阿里发布 Qwen-Audio-4 语音系列，合成登顶 Artificial Analysis 双榜
