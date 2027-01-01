@@ -13,3 +13,9 @@
 物理智能企业 Manifold AI 流形空间宣布完成超 3 亿元 A1 轮融资，累计融资超 10 亿元，估值超过 10 亿美元。本轮资金将用于物理智能模型扩规模，公司计划在 2027 年一季度发布参数量超 100B 的 PhyCoder 2.0 与超 30B 的 flash 版本，并适配国产芯片。
 
 **来源**：[界面新闻](https://www.jiemian.com/article/15509067.html)
+
+## 3. 《纽约时报》称 SpaceX 曾用 Claude 训练 Grok，马斯克淡化影响
+
+《纽约时报》报道称，SpaceX 工程师曾用 Anthropic 的模型逾一年来改进 Grok，这种蒸馏做法为 Anthropic 服务条款所禁止，相关访问已于 11 月被切断。马斯克回应称 Anthropic 编程样本数量微乎其微，并称是他本人因数据归属争议暂停了公司内部对 Anthropic 的使用。
+
+**来源**：[The Hindu](https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece)
