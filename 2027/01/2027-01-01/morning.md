@@ -19,3 +19,9 @@
 《纽约时报》报道称，SpaceX 工程师曾用 Anthropic 的模型逾一年来改进 Grok，这种蒸馏做法为 Anthropic 服务条款所禁止，相关访问已于 11 月被切断。马斯克回应称 Anthropic 编程样本数量微乎其微，并称是他本人因数据归属争议暂停了公司内部对 Anthropic 的使用。
 
 **来源**：[The Hindu](https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece)
+
+## 4. 普渡机器人完成约 1.5 亿美元融资，投后估值超 20 亿美元
+
+普渡机器人宣布完成约 1.5 亿美元新一轮融资，投后估值超过 20 亿美元。公司称其商用机器人累计出货已超 15 万台、覆盖 100 多个国家和地区，新资金将投入产品研发、产能扩张与全球供应链。
+
+**来源**：[韩联社/PR Newswire](https://www.yna.co.kr/view/RPR20261231006400353?section=international/press-release)
