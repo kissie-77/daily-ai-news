@@ -33,3 +33,5 @@ Anthropic 在帮助中心公告中确认，Claude 网页版与桌面版曾在 20
 **来源**：[AI Cyber Brief](https://aicyberbrief.com/article/update-anthropic-says-claude-sent-chat-titles-to-fraud-vendor-sift-since-june-2024-on-all-plans)
 
 ## 6. 奇瑞称将把具身智能发展为与汽车并重的主业
+
+奇瑞集团董事长尹同跃在 12 月 31 日发布的 2027 年新年献词中表示，将把具身智能产业定位为新的增长曲线，进而发展为与汽车并重的主业。献词同时提到奇瑞墨甲机器人全球累计交付超过 3000 台，并计划围绕 Robotaxi 与机器人两大方向推进原始创新。
