@@ -21,3 +21,5 @@ River AI 发布开放权重基座模型 River-1-Base，总参数 2.66 万亿、�
 **来源**：[科技日报](https://www.stdaily.com/web/gdxw/2027-01/01/content_639523.html)
 
 ## 4. Arcee 发布 426B 开放权重模型 Neo-Flash-Base
+
+Arcee 于 1 月 1 日发布第二代预训练模型 Neo-Flash-Base 与 Neo-Lite-Base，权重以 OpenMDW-1.1 许可上架 Hugging Face。Neo-Flash-Base 总参数 426B，采用中间 24 层重复三次的循环结构，支持 512K 上下文，公司称其在 2016 张 GB300 上用约 19 天完成 18 万亿 Token 训练；两款均为基座模型，后训练版本尚未发布。
