@@ -31,3 +31,5 @@ Arcee 于 1 月 1 日发布第二代预训练模型 Neo-Flash-Base 与 Neo-Lite-
 Anthropic 在帮助中心公告中确认，Claude 网页版与桌面版曾在 2024 年 6 月至 2026 年 12 月期间，误将对话、项目与 Artifact 标题发送给欺诈检测供应商 Sift，少数情况下还涉及页面地址与移动端位置数据。公司称完整对话未被共享，Sift 不会用这些标题训练模型并正在删除相关数据，用户被建议更新应用、重启桌面版并刷新已打开的标签页。
 
 **来源**：[AI Cyber Brief](https://aicyberbrief.com/article/update-anthropic-says-claude-sent-chat-titles-to-fraud-vendor-sift-since-june-2024-on-all-plans)
+
+## 6. 奇瑞称将把具身智能发展为与汽车并重的主业
