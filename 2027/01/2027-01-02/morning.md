@@ -13,3 +13,5 @@ SpaceX Super Intelligence 于 12 月 31 日开放 Grok 5 的申请制 Beta，该
 River AI 发布开放权重基座模型 River-1-Base，总参数 2.66 万亿、每 Token 激活 528 亿，支持约 100 万 Token 原生上下文，权重已上架 Hugging Face。公司称四人团队约 60 天完成训练，但该模型未经指令微调，完整权重约 5.32TB，实际部署门槛很高。
 
 **来源**：[Dealroom](https://dealroom.co/news/186100-river-ai-s-2-66t-parameter-open-model-built-by-four-people-in-60-days/)
+
+## 3. 《人工智能法（草案）》全文公布并公开征求意见
