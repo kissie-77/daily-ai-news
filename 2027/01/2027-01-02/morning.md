@@ -1,3 +1,7 @@
 # 每日 AI 事件 · 2027-01-02
 
 > 更新时间：2027-01-02 10:00（北京时间）｜收录范围：2026-12-31 ~ 2027-01-01｜摘要为自行整理，详情请以原文为准。
+
+## 1. Grok 5 开启限量 Beta，Artificial Analysis 指数达 60 分
+
+SpaceX Super Intelligence 于 12 月 31 日开放 Grok 5 的申请制 Beta，该模型为 1.8 万亿参数的循环 Transformer，上下文窗口约 50 万 Token。Artificial Analysis 给出的智能指数为 60 分，较 Grok 4.7 的 34 分大幅提升，但仍落后于 Claude Opus 5.6 等头部模型；Beta 期间 API 价格为标价的一半。
